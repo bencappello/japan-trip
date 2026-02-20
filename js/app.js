@@ -14,6 +14,7 @@
   let mapRouteLine = null;
   let imageById = {};
   let imageByActivity = {};
+  let selectedDestIndex = 0;
   let lightboxImages = [];
   let lightboxIndex = 0;
 
@@ -124,6 +125,7 @@
 
   function selectOption(index) {
     selectedOptionIndex = index;
+    selectedDestIndex = 0;
     const option = tripData.tripOptions[index];
 
     // Update accent color
@@ -140,8 +142,9 @@
     // Update map
     updateMap(option.destinations);
 
-    // Render itinerary
-    renderItinerary(option);
+    // Render dest nav and first destination
+    renderDestNav(option);
+    renderSingleDestination(option, 0);
   }
 
   // --- Trip Meta ---
@@ -235,6 +238,59 @@
     // Fit bounds
     if (coords.length > 1) {
       map.fitBounds(coords, { padding: [40, 40] });
+    }
+  }
+
+  // --- Destination Nav ---
+  function renderDestNav(option) {
+    const navSection = document.getElementById('dest-nav');
+    const bar = document.getElementById('dest-nav-bar');
+    bar.className = 'dest-nav-bar';
+    bar.innerHTML = '';
+
+    option.destinations.forEach((dest, i) => {
+      if (i > 0) {
+        const arrow = document.createElement('div');
+        arrow.className = 'dest-nav-arrow';
+        arrow.innerHTML = '&#x2192;';
+        bar.appendChild(arrow);
+      }
+
+      const node = document.createElement('div');
+      node.className = 'dest-nav-node' + (i === selectedDestIndex ? ' active' : '');
+      node.dataset.index = i;
+      node.innerHTML = `
+        <div class="dest-nav-node-name">${dest.name}</div>
+        <div class="dest-nav-node-dates">${dest.dates}</div>
+      `;
+      node.addEventListener('click', () => selectDestination(i));
+      bar.appendChild(node);
+    });
+
+    navSection.classList.add('visible');
+  }
+
+  function selectDestination(index) {
+    const option = tripData.tripOptions[selectedOptionIndex];
+    selectedDestIndex = index;
+
+    // Update active node
+    document.querySelectorAll('.dest-nav-node').forEach((node, i) => {
+      node.classList.toggle('active', i === index);
+    });
+
+    renderSingleDestination(option, index);
+
+    // Scroll itinerary into view
+    document.getElementById('itinerary').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function renderSingleDestination(option, destIndex) {
+    const container = document.getElementById('itinerary-content');
+    container.innerHTML = '';
+    const dest = option.destinations[destIndex];
+    if (dest) {
+      container.appendChild(renderDestination(dest, destIndex, option));
     }
   }
 
@@ -418,11 +474,13 @@
         </div>
       `;
 
-      // Lightbox on image click
+      // Open lightbox on image click
       const imgWrap = card.querySelector('.activity-card-img-wrap');
       if (imgWrap) {
         imgWrap.addEventListener('click', () => {
-          openLightboxFromGallery(destImages, img);
+          const images = imageByActivity[act.name] || [];
+          const img = images[0];
+          if (img) openLightboxFromGallery(destImages, img);
         });
       }
 
@@ -470,10 +528,13 @@
         </div>
       `;
 
+      // Open lightbox on image click
       const imgWrap = card.querySelector('.food-card-img-wrap');
       if (imgWrap) {
         imgWrap.addEventListener('click', () => {
-          openLightboxFromGallery(destImages, img);
+          const images = imageByActivity[food.name] || [];
+          const img = images[0];
+          if (img) openLightboxFromGallery(destImages, img);
         });
       }
 
@@ -519,10 +580,13 @@
         </div>
       `;
 
+      // Open lightbox on image click
       const imgWrap = card.querySelector('.nightlife-card-img-wrap');
       if (imgWrap) {
         imgWrap.addEventListener('click', () => {
-          openLightboxFromGallery(destImages, img);
+          const images = imageByActivity[bar.name] || [];
+          const img = images[0];
+          if (img) openLightboxFromGallery(destImages, img);
         });
       }
 

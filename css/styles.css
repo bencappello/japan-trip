@@ -809,6 +809,93 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   transform: scale(1.08);
 }
 
+/* --- Destination Nav --- */
+#dest-nav {
+  padding: 0 0 16px;
+  background: var(--bg-alt);
+  display: none;
+}
+
+#dest-nav.visible {
+  display: block;
+}
+
+.dest-nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+  padding: 8px 0 12px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.dest-nav-bar::-webkit-scrollbar {
+  height: 4px;
+}
+
+.dest-nav-bar::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}
+
+.dest-nav-node {
+  flex-shrink: 0;
+  padding: 10px 20px;
+  border-radius: 40px;
+  cursor: pointer;
+  text-align: center;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  transition: all var(--transition);
+  position: relative;
+}
+
+.dest-nav-node:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.dest-nav-node.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.dest-nav-node-name {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dest-nav-node.active .dest-nav-node-name {
+  color: #fff;
+}
+
+.dest-nav-node-dates {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  margin-top: 1px;
+}
+
+.dest-nav-node.active .dest-nav-node-dates {
+  color: rgba(255,255,255,0.85);
+}
+
+.dest-nav-arrow {
+  flex-shrink: 0;
+  width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  opacity: 0.5;
+}
+
 /* --- Lightbox --- */
 .lightbox {
   position: fixed;
@@ -955,6 +1042,20 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .lightbox-next {
     font-size: 2rem;
   }
+
+  .dest-nav-node {
+    padding: 8px 14px;
+  }
+
+  .dest-nav-node-name {
+    font-size: 0.85rem;
+  }
+
+  .dest-nav-arrow {
+    width: 24px;
+    font-size: 0.9rem;
+  }
+
 }
 
 @media (max-width: 480px) {
