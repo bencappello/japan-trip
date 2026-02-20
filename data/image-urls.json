@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "totalImages": 58,
+    "source": "Unsplash (free license)",
+    "sizingParams": "?w=1200&q=80 for standard, adjustable via query params",
+    "generatedDate": "2026-02-20",
+    "phase": "Phase 2 - Image Collection"
+  },
+  "destinations": {
+    "tokyo": {
+      "name": "Tokyo",
+      "shared": true,
+      "images": [
+        {
+          "id": "tokyo-hero",
+          "subject": "Tokyo cityscape at night - aerial view with city lights",
+          "url": "https://images.unsplash.com/photo-1493514789931-586cb221d7a7?w=1200&q=80",
+          "credit": "Fumiaki Hayashi on Unsplash",
+          "category": "hero",
+          "mapTo": ["tokyo"]
+        },
+        {
+          "id": "meiji-shrine",
+          "subject": "Meiji Shrine - large torii gate",
+          "url": "https://images.unsplash.com/photo-1686933021179-f376a84dfc66?w=1200&q=80",
+          "credit": "Andrea Serini on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Meiji Shrine"]
+        },
+        {
+          "id": "sensoji-temple",
+          "subject": "Senso-ji Temple - Kaminarimon Thunder Gate lit up at night",
+          "url": "https://images.unsplash.com/photo-1576240228097-d433bba865de?w=1200&q=80",
+          "credit": "Tomas Malik on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Senso-ji Temple"]
+        },
+        {
+          "id": "tokyo-skytree",
+          "subject": "Tokyo Skytree tower dominating the city skyline",
+          "url": "https://images.unsplash.com/photo-1740982355439-659cf202f8d7?w=1200&q=80",
+          "credit": "Yuta Koike on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Tokyo Skytree"]
+        },
+        {
+          "id": "shibuya-crossing",
+          "subject": "Shibuya Crossing at night with neon lights",
+          "url": "https://images.unsplash.com/photo-1764418658548-bcc513884a7b?w=1200&q=80",
+          "credit": "Sarmat Batagov on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Shibuya Crossing & Shibuya Sky"]
+        },
+        {
+          "id": "teamlab",
+          "subject": "teamLab Planets - immersive digital art with pink and purple lights",
+          "url": "https://images.unsplash.com/photo-1705807671587-81d85d4df63c?w=1200&q=80",
+          "credit": "Nichika Sakurai on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["teamLab Planets"]
+        },
+        {
+          "id": "imperial-palace",
+          "subject": "Imperial Palace - bridge over moat with palace building",
+          "url": "https://images.unsplash.com/photo-1715917180615-c3bd76e80732?w=1200&q=80",
+          "credit": "Michael Heise on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Imperial Palace East Gardens"]
+        },
+        {
+          "id": "harajuku",
+          "subject": "Harajuku/Takeshita Street - colorful crowd walking on street",
+          "url": "https://images.unsplash.com/photo-1664806462678-5df01513f7b9?w=1200&q=80",
+          "credit": "Caroline Roose on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Harajuku & Takeshita Street"]
+        },
+        {
+          "id": "akihabara",
+          "subject": "Akihabara - brightly lit Japanese street signs at night",
+          "url": "https://images.unsplash.com/photo-1758881820910-58c3de74dbdd?w=1200&q=80",
+          "credit": "Intrepid on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Akihabara Electric Town"]
+        },
+        {
+          "id": "omoide-yokocho",
+          "subject": "Omoide Yokocho (Memory Lane) - narrow alley at nighttime in Shinjuku",
+          "url": "https://images.unsplash.com/photo-1508504874959-d752ef44e99a?w=1200&q=80",
+          "credit": "Chris Yang on Unsplash",
+          "category": "food",
+          "mapTo": ["Omoide Yokocho (Memory Lane)"]
+        },
+        {
+          "id": "ramen",
+          "subject": "Tonkotsu ramen bowl with pork",
+          "url": "https://images.unsplash.com/photo-1635379511574-bc167ca085c8?w=1200&q=80",
+          "credit": "Frank from 5 AM Ramen on Unsplash",
+          "category": "food",
+          "mapTo": ["Ichiran Ramen", "Tsuta (Michelin-Starred Ramen)"]
+        },
+        {
+          "id": "sushi",
+          "subject": "Nigiri sushi plate with soy sauce",
+          "url": "https://images.unsplash.com/photo-1664648184110-f63a5e5b4ce3?w=1200&q=80",
+          "credit": "Maryam Sicard on Unsplash",
+          "category": "food",
+          "mapTo": ["Sushi Matsumoto", "Sushi no Midori", "KINKA Sushi Bar Izakaya"]
+        },
+        {
+          "id": "golden-gai",
+          "subject": "Golden Gai - narrow alley with signs and tiny bars in Shinjuku",
+          "url": "https://images.unsplash.com/photo-1676763118176-3ff8ffa7ddd4?w=1200&q=80",
+          "credit": "Tatsuya 000 on Unsplash",
+          "category": "nightlife",
+          "mapTo": ["Golden Gai"]
+        },
+        {
+          "id": "cocktail-bar",
+          "subject": "Tokyo cocktail bar - dimly lit bar interior with bottles",
+          "url": "https://images.unsplash.com/photo-1771308356423-6f27b4030ed0?w=1200&q=80",
+          "credit": "Jason Leung on Unsplash",
+          "category": "nightlife",
+          "mapTo": ["Bar Benfiddich", "Bar High Five", "Gen Yamamoto"]
+        },
+        {
+          "id": "ginza",
+          "subject": "Ginza district - pedestrian shopping street",
+          "url": "https://images.unsplash.com/photo-1523990853274-86278eb4e38c?w=1200&q=80",
+          "credit": "John Cameron on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Ginza District"]
+        }
+      ]
+    },
+    "nagano": {
+      "name": "Jigokudani & Nagano",
+      "shared": false,
+      "optionId": "snow-monkey",
+      "images": [
+        {
+          "id": "nagano-snow-monkeys-hero",
+          "subject": "Snow monkeys bathing in hot spring at Jigokudani",
+          "url": "https://images.unsplash.com/photo-1677030043730-ca16085218a1?w=1200&q=80",
+          "credit": "Rogério Toledo on Unsplash",
+          "category": "hero",
+          "mapTo": ["Jigokudani Monkey Park"]
+        },
+        {
+          "id": "nagano-snow-monkey-closeup",
+          "subject": "Snow monkey close-up portrait",
+          "url": "https://images.unsplash.com/photo-1761165308649-78e8f6d55b88?w=1200&q=80",
+          "credit": "Sir. Simo on Unsplash",
+          "category": "nature",
+          "mapTo": ["Jigokudani Monkey Park"]
+        },
+        {
+          "id": "nagano-zenkoji-temple",
+          "subject": "Zenko-ji Temple gate with distant mountains, Nagano",
+          "url": "https://images.unsplash.com/photo-1761784302041-9e5f158e6c27?w=1200&q=80",
+          "credit": "hiding ninja on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Zenko-ji Temple"]
+        },
+        {
+          "id": "nagano-snowy-forest-path",
+          "subject": "Person walking through snow-covered forest trail",
+          "url": "https://images.unsplash.com/photo-1708752215203-9063cea0c80b?w=1200&q=80",
+          "credit": "Junel Mujar on Unsplash",
+          "category": "nature",
+          "mapTo": ["Korakukan Ryokan"]
+        },
+        {
+          "id": "nagano-ryokan",
+          "subject": "Traditional Japanese inn illuminated at night with red bridge",
+          "url": "https://images.unsplash.com/photo-1769345808116-7eee6dfad421?w=1200&q=80",
+          "credit": "Michael Bai on Unsplash",
+          "category": "accommodation",
+          "mapTo": ["Korakukan Ryokan"]
+        },
+        {
+          "id": "nagano-onsen-rotenburo",
+          "subject": "Snow falling on covered outdoor hot spring (rotenburo)",
+          "url": "https://images.unsplash.com/photo-1761929586535-589bc67b34a2?w=1200&q=80",
+          "credit": "hiding ninja on Unsplash",
+          "category": "onsen",
+          "mapTo": ["Shibu Onsen Bath-Hopping"]
+        },
+        {
+          "id": "nagano-soba-noodles",
+          "subject": "Delicious bowl of Japanese soba noodles",
+          "url": "https://images.unsplash.com/photo-1747223695587-35e56c6492f3?w=1200&q=80",
+          "credit": "Kouji Tsuru on Unsplash",
+          "category": "food",
+          "mapTo": ["Shinshu Soba Noodles"]
+        },
+        {
+          "id": "nagano-shibu-onsen-village",
+          "subject": "River running through snow-covered Shibu Onsen town, Nagano",
+          "url": "https://images.unsplash.com/photo-1677283818905-af4f00a9883a?w=1200&q=80",
+          "credit": "Chloe Evans on Unsplash",
+          "category": "destination",
+          "mapTo": ["Shibu Onsen Bath-Hopping"]
+        }
+      ]
+    },
+    "takayama": {
+      "name": "Takayama",
+      "shared": false,
+      "optionId": "alpine-heritage",
+      "images": [
+        {
+          "id": "takayama-old-town",
+          "subject": "Takayama Sanmachi old town street with traditional wooden buildings",
+          "url": "https://images.unsplash.com/photo-1764672277000-5b30f1067b99?w=1200&q=80",
+          "credit": "Airu on Unsplash",
+          "category": "hero",
+          "mapTo": ["Sanmachi Suji (Old Town)"]
+        },
+        {
+          "id": "shirakawago-village",
+          "subject": "Shirakawa-go UNESCO thatched-roof village in snow",
+          "url": "https://images.unsplash.com/photo-1675725337465-d78445c2a924?w=1200&q=80",
+          "credit": "Vicky Ng on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Shirakawa-go Day Trip"]
+        },
+        {
+          "id": "shirakawago-farmhouse",
+          "subject": "Shirakawa-go single gassho-zukuri thatched farmhouse in snow",
+          "url": "https://images.unsplash.com/photo-1677031640337-2effdbc488e6?w=1200&q=80",
+          "credit": "Rogério Toledo on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Shirakawa-go Day Trip"]
+        },
+        {
+          "id": "sake-brewery",
+          "subject": "Traditional Japanese sake barrels with kanji writing",
+          "url": "https://images.unsplash.com/photo-1758470475891-5dae231b01b5?w=1200&q=80",
+          "credit": "Vinicius on Unsplash",
+          "category": "food-drink",
+          "mapTo": ["Sake Brewery Tasting Tour"]
+        },
+        {
+          "id": "morning-market",
+          "subject": "Japanese market stall with various goods and signage",
+          "url": "https://images.unsplash.com/photo-1759299983447-0f7e2e63cfeb?w=1200&q=80",
+          "credit": "Johnny Ho on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Morning Markets"]
+        },
+        {
+          "id": "hida-beef",
+          "subject": "Wagyu roast beef",
+          "url": "https://images.unsplash.com/photo-1566904326734-e17fb7905d35?w=1200&q=80",
+          "credit": "Richard Iwaki on Unsplash",
+          "category": "food",
+          "mapTo": ["Hida Beef Street Food Tour", "Matsuki-ushi (A5 Hida Beef Dinner)", "Hida Beef (Hida-gyu)"]
+        },
+        {
+          "id": "takayama-jinya",
+          "subject": "Takayama Jinya historic government building entrance",
+          "url": "https://images.unsplash.com/photo-1708142219466-4efec16c17b4?w=1200&q=80",
+          "credit": "Ronin on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Takayama Jinya"]
+        },
+        {
+          "id": "hida-folk-village",
+          "subject": "Hida no Sato Folk Village traditional thatched gassho-zukuri houses",
+          "url": "https://images.unsplash.com/photo-1660911906213-bc30ec6ed477?w=1200&q=80",
+          "credit": "Phurichaya Kitticharin on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Hida Folk Village"]
+        },
+        {
+          "id": "mitarashi-dango",
+          "subject": "Mitarashi dango skewers arranged around a charcoal grill",
+          "url": "https://images.unsplash.com/photo-1764684860954-f3d8f1503691?w=1200&q=80",
+          "credit": "Fumiaki Hayashi on Unsplash",
+          "category": "food",
+          "mapTo": ["Mitarashi Dango"]
+        },
+        {
+          "id": "mountain-village",
+          "subject": "Scenic Japanese mountain village with thatched roofs",
+          "url": "https://images.unsplash.com/photo-1736893309926-b304f1b5af33?w=1200&q=80",
+          "credit": "JP Sheard on Unsplash",
+          "category": "destination",
+          "mapTo": ["Takayama"]
+        }
+      ]
+    },
+    "hakone": {
+      "name": "Hakone",
+      "shared": false,
+      "optionId": "hot-springs-fuji",
+      "images": [
+        {
+          "id": "hakone-fuji-lake-hero",
+          "subject": "Mt Fuji from Lake Ashi with torii gate",
+          "url": "https://images.unsplash.com/photo-1749352133990-67bf2a652149?w=1200&q=80",
+          "credit": "Helmi Tan on Unsplash",
+          "category": "hero",
+          "mapTo": ["Lake Ashi Pirate Ship Cruise"]
+        },
+        {
+          "id": "hakone-mt-fuji",
+          "subject": "Mt Fuji reflected in lake at sunrise",
+          "url": "https://images.unsplash.com/photo-1618278942403-e973260cc425?w=1200&q=80",
+          "credit": "Tommy Silver on Unsplash",
+          "category": "nature",
+          "mapTo": ["Hakone Sightseeing Loop"]
+        },
+        {
+          "id": "hakone-shrine-torii",
+          "subject": "Hakone Shrine red torii gate on Lake Ashi",
+          "url": "https://images.unsplash.com/photo-1601823947179-2d2397d68d5e?w=1200&q=80",
+          "credit": "Syuhei Inoue on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Hakone Shrine"]
+        },
+        {
+          "id": "hakone-pirate-ship",
+          "subject": "Lake Ashi sightseeing pirate ship with torii gate",
+          "url": "https://images.unsplash.com/photo-1726456357343-95137bd8a065?w=1200&q=80",
+          "credit": "Taisia Karaseva on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Lake Ashi Pirate Ship Cruise"]
+        },
+        {
+          "id": "hakone-owakudani",
+          "subject": "Owakudani volcanic valley with sulfur steam vents",
+          "url": "https://images.unsplash.com/photo-1583901342520-0ce87c2750a8?w=1200&q=80",
+          "credit": "Yusheng Deng on Unsplash",
+          "category": "nature",
+          "mapTo": ["Owakudani Volcanic Valley"]
+        },
+        {
+          "id": "hakone-open-air-museum",
+          "subject": "Hakone Open Air Museum sculpture garden",
+          "url": "https://images.unsplash.com/photo-1661997405495-d3ba07ad7cbc?w=1200&q=80",
+          "credit": "Leo Okuyama on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Hakone Open Air Museum"]
+        },
+        {
+          "id": "hakone-onsen",
+          "subject": "Traditional outdoor onsen hot spring bath",
+          "url": "https://images.unsplash.com/photo-1733653024328-9d3f37fdfb73?w=1200&q=80",
+          "credit": "Leopold Maitre on Unsplash",
+          "category": "onsen",
+          "mapTo": ["Hakone Sightseeing Loop"]
+        },
+        {
+          "id": "hakone-ropeway",
+          "subject": "Hakone Ropeway gondolas over mountains at Owakudani",
+          "url": "https://images.unsplash.com/photo-1631069615023-f78f564420d9?w=1200&q=80",
+          "credit": "K Soma on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Hakone Sightseeing Loop"]
+        },
+        {
+          "id": "hakone-black-eggs",
+          "subject": "Owakudani kuro-tamago black egg with Mt Fuji view",
+          "url": "https://images.unsplash.com/photo-1683995308309-5cd9940265a6?w=1200&q=80",
+          "credit": "Snowscat on Unsplash",
+          "category": "food",
+          "mapTo": ["Kuro-Tamago (Black Eggs)"]
+        }
+      ]
+    },
+    "kyoto": {
+      "name": "Kyoto",
+      "shared": true,
+      "images": [
+        {
+          "id": "kyoto-fushimi-inari",
+          "subject": "Fushimi Inari thousand torii gates tunnel",
+          "url": "https://images.unsplash.com/photo-1753517457294-2bf4694e3760?w=1200&q=80",
+          "credit": "T Y on Unsplash",
+          "category": "hero",
+          "mapTo": ["Fushimi Inari Shrine"]
+        },
+        {
+          "id": "kyoto-kinkakuji",
+          "subject": "Kinkaku-ji Golden Pavilion reflected in tranquil water",
+          "url": "https://images.unsplash.com/photo-1762876244985-fe7816b0c77c?w=1200&q=80",
+          "credit": "Bart Wellens on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Kinkaku-ji (Golden Pavilion)"]
+        },
+        {
+          "id": "kyoto-arashiyama-bamboo",
+          "subject": "Arashiyama Bamboo Grove pathway between towering bamboo trees",
+          "url": "https://images.unsplash.com/photo-1511364033374-07ffa0c99c4c?w=1200&q=80",
+          "credit": "Matteo Ferrero on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Arashiyama Bamboo Grove & Monkey Park"]
+        },
+        {
+          "id": "kyoto-kiyomizu-dera",
+          "subject": "Kiyomizu-dera temple pagoda overlooking Kyoto city",
+          "url": "https://images.unsplash.com/photo-1552747661-4cb48fb0dd07?w=1200&q=80",
+          "credit": "Perspective Nature on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Kiyomizu-dera"]
+        },
+        {
+          "id": "kyoto-philosophers-path",
+          "subject": "Philosopher's Path tree-lined canal walkway in Kyoto",
+          "url": "https://images.unsplash.com/photo-1712829964311-a13d9015b5a1?w=1200&q=80",
+          "credit": "Dmitry Romanoff on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Ginkaku-ji (Silver Pavilion) & Philosopher's Path"]
+        },
+        {
+          "id": "kyoto-nijo-castle",
+          "subject": "Nijo Castle traditional Japanese architecture with visitors",
+          "url": "https://images.unsplash.com/photo-1742203752282-0adce47d47c3?w=1200&q=80",
+          "credit": "Charlie Charoenwattana on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Nijo Castle"]
+        },
+        {
+          "id": "kyoto-gion-district",
+          "subject": "Gion District traditional wooden machiya buildings with tiled roofs",
+          "url": "https://images.unsplash.com/photo-1771030666475-438be4471b65?w=1200&q=80",
+          "credit": "Peter Thomas on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Gion District Walk"]
+        },
+        {
+          "id": "kyoto-nishiki-market",
+          "subject": "Nishiki Market colorful arched ceiling over busy street market",
+          "url": "https://images.unsplash.com/photo-1763475775262-3d5ef2b1bcc3?w=1200&q=80",
+          "credit": "Kate Wells on Unsplash",
+          "category": "food",
+          "mapTo": ["Nishiki Market"]
+        },
+        {
+          "id": "kyoto-pontocho-alley",
+          "subject": "Pontocho Alley narrow lantern-lit atmospheric alleyway at night",
+          "url": "https://images.unsplash.com/photo-1750346141354-6c6476607992?w=1200&q=80",
+          "credit": "Julien on Unsplash",
+          "category": "food",
+          "mapTo": ["Pontocho Dining Alley"]
+        },
+        {
+          "id": "kyoto-temple-general",
+          "subject": "Nanzen-ji temple scenic Kyoto pathway with green trees",
+          "url": "https://images.unsplash.com/photo-1590942395945-745e5e441db8?w=1200&q=80",
+          "credit": "Remi Bertogliati on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Nanzen-ji", "Ryoan-ji"]
+        }
+      ]
+    },
+    "nara": {
+      "name": "Nara",
+      "shared": true,
+      "note": "Day trip from Kyoto - shared across all 3 options",
+      "images": [
+        {
+          "id": "nara-deer",
+          "subject": "Friendly Nara deer in park",
+          "url": "https://images.unsplash.com/photo-1666621955070-b1800aef7f9b?w=1200&q=80",
+          "credit": "Putra Mahirudin on Unsplash",
+          "category": "hero",
+          "mapTo": ["Nara Day Trip"]
+        },
+        {
+          "id": "nara-todaiji",
+          "subject": "Todai-ji grand traditional wooden temple with ornate architecture",
+          "url": "https://images.unsplash.com/photo-1771518086651-0ab70a2b5935?w=1200&q=80",
+          "credit": "Vik Molina on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Nara Day Trip"]
+        },
+        {
+          "id": "nara-kasuga-taisha",
+          "subject": "Kasuga Taisha shrine hanging lanterns in temple building",
+          "url": "https://images.unsplash.com/photo-1678481926599-9d22060ae552?w=1200&q=80",
+          "credit": "Ricky LK on Unsplash",
+          "category": "sightseeing",
+          "mapTo": ["Nara Day Trip"]
+        }
+      ]
+    },
+    "general": {
+      "name": "General / Shared",
+      "shared": true,
+      "images": [
+        {
+          "id": "cherry-blossoms",
+          "subject": "Cherry blossoms at night along Meguro River Tokyo",
+          "url": "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=1200&q=80",
+          "credit": "Sora Sagano on Unsplash",
+          "category": "cherry-blossoms",
+          "mapTo": ["Early Cherry Blossoms"]
+        },
+        {
+          "id": "food-matcha-tea",
+          "subject": "Matcha green tea being whisked in traditional bowl",
+          "url": "https://images.unsplash.com/photo-1753009712810-3f72c3f72548?w=1200&q=80",
+          "credit": "Zed Can on Unsplash",
+          "category": "food",
+          "mapTo": ["Kyoto food"]
+        },
+        {
+          "id": "food-kaiseki",
+          "subject": "Traditional Japanese kaiseki multi-course meal with various small dishes",
+          "url": "https://images.unsplash.com/photo-1766582931800-fd79665257fa?w=1200&q=80",
+          "credit": "Yosuke Ota on Unsplash",
+          "category": "food",
+          "mapTo": ["Kikunoi Honten", "Ryokan Kaiseki"]
+        }
+      ]
+    }
+  },
+  "imagesByOption": {
+    "snow-monkey": {
+      "heroImage": "nagano-snow-monkeys-hero",
+      "destinationImages": {
+        "tokyo": ["tokyo-hero", "meiji-shrine", "sensoji-temple", "tokyo-skytree", "shibuya-crossing", "teamlab", "imperial-palace", "harajuku", "akihabara", "omoide-yokocho", "ramen", "sushi", "golden-gai", "cocktail-bar", "ginza"],
+        "nature": ["nagano-snow-monkeys-hero", "nagano-snow-monkey-closeup", "nagano-zenkoji-temple", "nagano-snowy-forest-path", "nagano-ryokan", "nagano-onsen-rotenburo", "nagano-soba-noodles", "nagano-shibu-onsen-village"],
+        "kyoto": ["kyoto-fushimi-inari", "kyoto-kinkakuji", "kyoto-arashiyama-bamboo", "kyoto-kiyomizu-dera", "kyoto-philosophers-path", "kyoto-nijo-castle", "kyoto-gion-district", "kyoto-nishiki-market", "kyoto-pontocho-alley", "kyoto-temple-general", "nara-deer", "nara-todaiji", "nara-kasuga-taisha", "food-matcha-tea", "food-kaiseki"],
+        "tokyo-return": ["cherry-blossoms"]
+      }
+    },
+    "alpine-heritage": {
+      "heroImage": "takayama-old-town",
+      "destinationImages": {
+        "tokyo": ["tokyo-hero", "meiji-shrine", "sensoji-temple", "tokyo-skytree", "shibuya-crossing", "teamlab", "imperial-palace", "harajuku", "akihabara", "omoide-yokocho", "ramen", "sushi", "golden-gai", "cocktail-bar", "ginza"],
+        "nature": ["takayama-old-town", "shirakawago-village", "shirakawago-farmhouse", "sake-brewery", "morning-market", "hida-beef", "takayama-jinya", "hida-folk-village", "mitarashi-dango", "mountain-village"],
+        "kyoto": ["kyoto-fushimi-inari", "kyoto-kinkakuji", "kyoto-arashiyama-bamboo", "kyoto-kiyomizu-dera", "kyoto-philosophers-path", "kyoto-nijo-castle", "kyoto-gion-district", "kyoto-nishiki-market", "kyoto-pontocho-alley", "kyoto-temple-general", "nara-deer", "nara-todaiji", "nara-kasuga-taisha", "food-matcha-tea", "food-kaiseki"],
+        "tokyo-return": ["cherry-blossoms"]
+      }
+    },
+    "hot-springs-fuji": {
+      "heroImage": "hakone-fuji-lake-hero",
+      "destinationImages": {
+        "tokyo": ["tokyo-hero", "meiji-shrine", "sensoji-temple", "tokyo-skytree", "shibuya-crossing", "teamlab", "imperial-palace", "harajuku", "akihabara", "omoide-yokocho", "ramen", "sushi", "golden-gai", "cocktail-bar", "ginza"],
+        "nature": ["hakone-fuji-lake-hero", "hakone-mt-fuji", "hakone-shrine-torii", "hakone-pirate-ship", "hakone-owakudani", "hakone-open-air-museum", "hakone-onsen", "hakone-ropeway", "hakone-black-eggs"],
+        "kyoto": ["kyoto-fushimi-inari", "kyoto-kinkakuji", "kyoto-arashiyama-bamboo", "kyoto-kiyomizu-dera", "kyoto-philosophers-path", "kyoto-nijo-castle", "kyoto-gion-district", "kyoto-nishiki-market", "kyoto-pontocho-alley", "kyoto-temple-general", "nara-deer", "nara-todaiji", "nara-kasuga-taisha", "food-matcha-tea", "food-kaiseki"],
+        "tokyo-return": ["cherry-blossoms"]
+      }
+    }
+  }
+}

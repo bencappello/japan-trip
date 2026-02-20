@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japan Trip Planner — Ben & Andrea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <header id="hero">
+    <div class="hero-image-wrap">
+      <img id="hero-img" src="" alt="Trip destination hero" class="hero-bg">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">March 12 &ndash; 24, 2026</p>
+      <h1 class="hero-title">Japan</h1>
+      <p class="hero-subtitle">Ben &amp; Andrea</p>
+    </div>
+  </header>
+
+  <!-- Option Picker -->
+  <section id="option-picker">
+    <div class="container">
+      <h2 class="section-label">Choose Your Adventure</h2>
+      <p class="section-desc">Three unique routes through Japan &mdash; same Tokyo &amp; Kyoto bookends, different nature destinations in between.</p>
+      <div id="option-cards" class="option-cards"></div>
+    </div>
+  </section>
+
+  <!-- Trip Meta Bar -->
+  <section id="trip-meta">
+    <div class="container">
+      <div class="meta-grid" id="meta-grid"></div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section id="map-section">
+    <div class="container">
+      <h2 class="section-label">Your Route</h2>
+      <div id="map" class="map-container"></div>
+    </div>
+  </section>
+
+  <!-- Itinerary -->
+  <main id="itinerary">
+    <div class="container" id="itinerary-content"></div>
+  </main>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+    <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer id="footer">
+    <div class="container">
+      <p>Built with care for Ben &amp; Andrea's Japan adventure. Data researched Feb 2026.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

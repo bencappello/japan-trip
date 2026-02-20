@@ -1,0 +1,1751 @@
+{
+  "tripMeta": {
+    "travelers": "Ben & Andrea",
+    "dates": "March 12-24, 2026",
+    "flight": {
+      "outbound": "LAX → Tokyo Narita, arrive March 13, 4:40 PM",
+      "return": "Tokyo → LAX, March 24"
+    },
+    "cherryBlossomForecast": {
+      "tokyo": {
+        "firstBloom": "March 21",
+        "fullBloom": "March 28",
+        "note": "First visit (Mar 13-15) too early; return visit (Mar 22-23) should catch first blooms"
+      },
+      "kyoto": {
+        "firstBloom": "March 24-25",
+        "fullBloom": "April 1-2",
+        "note": "Mar 19-21 is 3-5 days before first bloom; early-blooming weeping cherries and plum blossoms may be visible"
+      }
+    },
+    "transitCards": {
+      "recommendation": "Welcome Suica at Narita Airport or Suica on Apple Wallet",
+      "initialLoad": "3,000-5,000 yen per person"
+    }
+  },
+  "tripOptions": [
+    {
+      "id": "snow-monkey",
+      "name": "Snow Monkey Adventure",
+      "tagline": "Wild monkeys in hot springs, snowy forest walks, and ancient temples",
+      "color": "#4A90D9",
+      "icon": "🐵",
+      "natureCost": "~$700/person for 3 nights",
+      "destinations": [
+        {
+          "name": "Tokyo",
+          "dates": "Mar 13-15",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "Japan's electrifying capital — 2.5 days of temples, street food, neon-lit nightlife, and world-class bars. Arriving at Narita at 4:40 PM, you'll be in Shibuya or Shinjuku by 7:30 PM for your first Tokyo evening.",
+          "transitInfo": {
+            "arrival": "Narita Express to Shibuya/Shinjuku (~75-90 min, 3,250 yen). Trains every 30 min until ~9:45 PM. Arriving 4:40 PM → hotel by ~7:00-7:30 PM.",
+            "departure": "Hokuriku Shinkansen from Tokyo Station to Nagano (~80 min, 8,340 yen)"
+          },
+          "activities": [
+            {
+              "name": "Meiji Shrine",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Tokyo's most important Shinto shrine set in a 170-acre forest. Walking through the massive torii gate transports you from the city into tranquil woods.",
+              "hours": "~6:20 AM - 5:40 PM (March)",
+              "cost": "Free (Inner Garden 500 yen)",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Senso-ji Temple",
+              "category": "sightseeing",
+              "neighborhood": "Asakusa",
+              "description": "Tokyo's oldest temple (645 AD). The approach through the iconic Thunder Gate leads to a 250-meter shopping street with traditional snacks and souvenirs.",
+              "hours": "Grounds 24hr; Main Hall 6:30 AM - 5:00 PM",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false,
+              "tip": "Visit early morning for fewer crowds. Beautifully lit at night."
+            },
+            {
+              "name": "Tokyo Skytree",
+              "category": "sightseeing",
+              "neighborhood": "Sumida",
+              "description": "Japan's tallest structure at 634 meters with panoramic views of all Tokyo and Mt. Fuji on clear days. Combine with a Senso-ji visit.",
+              "hours": "10:00 AM - 10:00 PM",
+              "cost": "2,400-3,800 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false,
+              "tip": "Sunset visits offer day-to-night views."
+            },
+            {
+              "name": "Shibuya Crossing & Shibuya Sky",
+              "category": "sightseeing",
+              "neighborhood": "Shibuya",
+              "description": "The world's busiest pedestrian crossing with up to 3,000 people per cycle. Shibuya Sky observation deck (229m) offers stunning 360° views — book a sunset time slot.",
+              "hours": "Crossing: always; Sky: 10 AM - 10:30 PM",
+              "cost": "Crossing free; Sky 2,200 yen advance",
+              "timeNeeded": "1-1.5 hours combined",
+              "reservationRequired": true,
+              "tip": "Blue hour (just after sunset) is best for crossing photos."
+            },
+            {
+              "name": "teamLab Planets",
+              "category": "sightseeing",
+              "neighborhood": "Toyosu",
+              "description": "Immersive digital art museum where you walk barefoot through water, mirrors, and digital installations. Closing in 2027 — limited-time opportunity.",
+              "hours": "8:30 AM - 10:00 PM",
+              "cost": "3,800 yen",
+              "timeNeeded": "1.5-2.5 hours",
+              "reservationRequired": true,
+              "tip": "Wear shorts or pants that roll up (you wade through water). Book early — very in-demand."
+            },
+            {
+              "name": "Imperial Palace East Gardens",
+              "category": "sightseeing",
+              "neighborhood": "Chiyoda",
+              "description": "Publicly accessible palace grounds built on former Edo Castle defenses. Beautiful Japanese gardens, historical gates, and stone walls.",
+              "hours": "9:00 AM - 5:00 PM (closed Mon & Fri)",
+              "cost": "Free",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Harajuku & Takeshita Street",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Tokyo's fashion and youth culture epicenter. A 400-meter lane packed with boutiques, crepe stands, character cafes, and pop-culture shops.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false,
+              "tip": "Combine with Meiji Shrine next door."
+            },
+            {
+              "name": "Akihabara Electric Town",
+              "category": "sightseeing",
+              "neighborhood": "Akihabara",
+              "description": "Tokyo's anime, gaming, and electronics mecca. Multi-story arcades, figure shops, retro game stores, and massive electronics retailers.",
+              "hours": "Most shops 10 AM - 8 PM; arcades later",
+              "cost": "Free to explore",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false,
+              "tip": "Best afternoon into evening for the neon-lit atmosphere."
+            },
+            {
+              "name": "Ginza District",
+              "category": "sightseeing",
+              "neighborhood": "Ginza",
+              "description": "Tokyo's most elegant shopping district with flagship luxury stores, world-class restaurants, and cultural attractions like Kabuki-za Theatre.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false,
+              "tip": "Weekend afternoons the main street becomes pedestrian-only. Gets quiet after 8-9 PM."
+            }
+          ],
+          "food": [
+            {
+              "name": "Omoide Yokocho (Memory Lane)",
+              "neighborhood": "Shinjuku",
+              "description": "Atmospheric narrow alley of tiny yakitori shacks dating to the post-war era. Charcoal smoke, tiny stools, and incredible grilled skewers.",
+              "cuisine": "Yakitori, izakaya",
+              "cost": "3,000-5,000 yen/person",
+              "hours": "6:00 PM onward",
+              "reservationRequired": false,
+              "tip": "Cash-only at most shops. Great before Golden Gai bar-hopping."
+            },
+            {
+              "name": "Ichiran Ramen",
+              "neighborhood": "Shibuya (flagship), plus many locations",
+              "description": "Iconic solo-booth tonkotsu ramen. Customize every element of your bowl on a paper form, then eat in a private booth.",
+              "cuisine": "Ramen",
+              "cost": "1,000-1,500 yen",
+              "hours": "Many locations 24 hours",
+              "reservationRequired": false,
+              "tip": "Shinjuku or Asakusa branches have shorter waits than Shibuya."
+            },
+            {
+              "name": "Sushi Matsumoto",
+              "neighborhood": "Shibuya",
+              "description": "Intimate omakase sushi counter near Shibuya Crossing. Excellent value Edomae-style nigiri with playful appetizers. Great date-night spot.",
+              "cuisine": "Sushi omakase",
+              "cost": "Lunch ~5,000 yen; Dinner ~11,000 yen",
+              "reservationRequired": true,
+              "tip": "Lunch omakase is outstanding value."
+            },
+            {
+              "name": "Uoshin",
+              "neighborhood": "Shinjuku",
+              "description": "Popular casual izakaya famous for incredibly fresh seafood. The signature 1,000-yen sashimi platter is a highlight.",
+              "cuisine": "Seafood izakaya",
+              "cost": "2,000-4,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Sushi no Midori",
+              "neighborhood": "Ginza (also Shibuya)",
+              "description": "Excellent-quality sushi at remarkably reasonable Ginza prices. Famous for an eel nigiri so large it's hard to eat in one bite.",
+              "cuisine": "Sushi",
+              "cost": "2,000-4,000 yen/person",
+              "reservationRequired": false,
+              "tip": "Arrive before opening to avoid 30-60 minute queues."
+            },
+            {
+              "name": "Shinjuku Kakekomi Gyoza",
+              "neighborhood": "Shinjuku",
+              "description": "Gyoza specialist with Edo-period fire brigade theme. Handmade gyoza that bursts with flavorful broth.",
+              "cuisine": "Gyoza",
+              "cost": "1,500-3,000 yen/person",
+              "reservationRequired": false
+            },
+            {
+              "name": "Tsuta (Michelin-Starred Ramen)",
+              "neighborhood": "Yoyogi-Uehara",
+              "description": "World's first Michelin-starred ramen. Refined Shoyu Soba with truffle oil and complex dashi. More subtle than typical ramen.",
+              "cuisine": "Ramen",
+              "cost": "1,500-2,000 yen",
+              "reservationRequired": false,
+              "tip": "Arrive early or expect a wait."
+            },
+            {
+              "name": "KINKA Sushi Bar Izakaya",
+              "neighborhood": "Roppongi",
+              "description": "Modern sushi bar known for photogenic mosaic sushi — assorted sushi arranged in a colorful grid pattern.",
+              "cuisine": "Sushi, izakaya",
+              "cost": "3,000-6,000 yen/person",
+              "reservationRequired": true,
+              "tip": "Weekend lunch is popular for the mosaic sushi set."
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Golden Gai",
+              "neighborhood": "Shinjuku",
+              "description": "A labyrinth of six narrow alleys with 200+ tiny bars, each seating 4-10 people. Every bar has unique character — music, cinema, literary, punk themed.",
+              "cost": "3,000-8,000 yen/evening (covers + drinks)",
+              "hours": "After 8 PM - 2-4 AM",
+              "tip": "Start at Albatross (tourist-friendly, 3 floors) or The Open Book (bookshelves, great lemon sours). Cash only.",
+              "topPicks": ["Albatross", "The Open Book", "Bar Plastic Model", "La Jetee"]
+            },
+            {
+              "name": "Bar Benfiddich",
+              "neighborhood": "Shinjuku",
+              "description": "#18 on World's 50 Best Bars. Bartender forages his own herbs and distills spirits from his farm. Apothecary-style cocktails made with freshly snapped mizunara twigs and farm-grown ingredients.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true,
+              "tip": "Let the bartender create something based on your flavor preferences."
+            },
+            {
+              "name": "Bar High Five",
+              "neighborhood": "Ginza",
+              "description": "One of Asia's most acclaimed cocktail bars. Bartenders ask your preferences and craft bespoke cocktails. Classic Japanese bartending — precise, graceful, focused on hospitality.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Gen Yamamoto",
+              "neighborhood": "Azabu-Juban",
+              "description": "Omakase-style cocktail tasting — a sequence of 4 or 6 drinks based on seasonal Japanese produce. Cocktail-making elevated to culinary art.",
+              "cost": "5,000-8,000 yen/tasting",
+              "reservationRequired": true,
+              "tip": "One of the most memorable nights you can have in Tokyo. Book well in advance."
+            },
+            {
+              "name": "Ce La Vi Tokyo",
+              "neighborhood": "Shibuya",
+              "description": "Glamorous rooftop bar with sweeping Shibuya skyline views. Tropical luxury vibes above the city.",
+              "cost": "1,500+ yen/cocktail",
+              "reservationRequired": true,
+              "tip": "Go after Shibuya Sky for a different angle on the same skyline."
+            }
+          ],
+          "tips": [
+            "Cash is still important — carry 10,000-20,000 yen. 7-Eleven ATMs accept foreign cards.",
+            "No tipping anywhere in Japan — it can be considered rude.",
+            "Last trains run around midnight-12:30 AM. Budget for taxi if staying out late.",
+            "Weather mid-March: highs 14-16°C (57-61°F), lows 5-8°C. Bring layers and light jacket.",
+            "Download Google Translate for camera function — great for menus.",
+            "Convenience stores (7-Eleven, FamilyMart, Lawson) are incredibly useful — meals, ATMs, Wi-Fi."
+          ],
+          "suggestedPairings": [
+            "Harajuku + Shibuya: Meiji Shrine → Yoyogi Park → Takeshita Street → Shibuya Crossing → Shibuya Sky (sunset) → dinner → Ce La Vi",
+            "Asakusa + Skytree: Senso-ji (morning) → Nakamise shopping → Tokyo Skytree → lunch in Solamachi",
+            "Shinjuku Evening: Omoide Yokocho (dinner) → Golden Gai (bars) → Bar Benfiddich (nightcap)",
+            "Ginza: Imperial Palace Gardens → Ginza stroll → Sushi no Midori (lunch) → Bar High Five (evening)"
+          ]
+        },
+        {
+          "name": "Jigokudani & Nagano",
+          "dates": "Mar 16-18",
+          "lat": 36.7333,
+          "lng": 138.4628,
+          "description": "Wild snow monkeys bathing in hot springs, the historic Korakukan ryokan deep in a snowy forest, and one of Japan's most important Buddhist temples. An unforgettable wilderness and onsen experience.",
+          "transitInfo": {
+            "arrival": "Hokuriku Shinkansen Tokyo → Nagano (~80 min, 8,340 yen), then Nagano Electric Railway → Yudanaka (~45 min, 1,290 yen), then bus + 25-min forest walk to Korakukan",
+            "departure": "Shinkansen Nagano → Kyoto via Tsuruga (~3-3.5 hours, ~14,000 yen)"
+          },
+          "activities": [
+            {
+              "name": "Jigokudani Monkey Park",
+              "category": "nature",
+              "description": "World-famous park where wild Japanese macaques soak in natural hot springs surrounded by snow. The only monkey troop in the world known to do this. Mid-March still has snow on the ground — prime time.",
+              "hours": "9:00 AM - 4:00 PM (winter)",
+              "cost": "800 yen",
+              "timeNeeded": "1.5-2 hours",
+              "reservationRequired": false,
+              "tip": "Arrive at 9 AM opening for fewest crowds. Don't touch or feed the monkeys."
+            },
+            {
+              "name": "Korakukan Ryokan",
+              "category": "accommodation",
+              "description": "Historic ryokan (est. 1864) located 100m from the monkey park. Monkeys may visit the property and appear at the outdoor onsen. Accessible only by 1.6km forest walk through snow. 13 rooms — book early.",
+              "cost": "~24,350 yen/person/night with meals",
+              "tip": "Pack light — you carry everything on the trail. Sturdy waterproof boots essential. Private family baths available for couples."
+            },
+            {
+              "name": "Zenko-ji Temple",
+              "category": "sightseeing",
+              "description": "One of Japan's most important Buddhist temples (1,400+ years). Famous saying: 'visit Zenko-ji at least once in a lifetime.' Features the Okaidan Meguri — a pitch-dark underground passage where you reach for a sacred key.",
+              "hours": "Grounds always open; inner temple ~5:30 AM - 4:30 PM",
+              "cost": "Grounds free; Okaidan 500-600 yen",
+              "timeNeeded": "1.5-2.5 hours",
+              "reservationRequired": false,
+              "tip": "The early morning O-asaji ceremony (led by monks at dawn) is deeply atmospheric."
+            },
+            {
+              "name": "Shibu Onsen Bath-Hopping",
+              "category": "onsen",
+              "description": "1,300-year-old atmospheric onsen village with the nine-bath pilgrimage (kyu-yu meguri). Visit all 9 public bathhouses, collecting stamps on a special towel, then receive a blessing at the temple.",
+              "cost": "Free for ryokan guests (towel extra)",
+              "timeNeeded": "2-3 hours",
+              "tip": "Best done in the evening. Walk between baths in yukata and wooden geta sandals through lantern-lit lanes."
+            },
+            {
+              "name": "Sake Tasting at Tamamura Main Store",
+              "category": "food-drink",
+              "description": "Sake brewery (est. 1805) near Yudanaka offering tastings. Cold climate and high-quality mountain water produce exceptional sake.",
+              "cost": "Free/low cost",
+              "timeNeeded": "1-2 hours"
+            },
+            {
+              "name": "Oyaki-Making Workshop",
+              "category": "cultural",
+              "description": "Make your own Nagano-style oyaki dumplings at Ogawa no Sho. Knead, fill, and cook them over a traditional irori hearth.",
+              "cost": "1,500-2,500 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": true
+            },
+            {
+              "name": "Shichimi Spice Blending at Yawataya Isogoro",
+              "category": "cultural",
+              "description": "Create your own custom seven-spice blend at this 270-year-old shop on the approach to Zenko-ji. One of Nagano's most popular souvenirs.",
+              "cost": "Varies",
+              "timeNeeded": "30-45 minutes"
+            }
+          ],
+          "food": [
+            {
+              "name": "Shinshu Soba Noodles",
+              "description": "Nagano's most famous food — exceptional buckwheat noodles prized for texture and aroma. Available everywhere from simple shops to refined restaurants.",
+              "cost": "800-1,500 yen"
+            },
+            {
+              "name": "Oyaki Dumplings",
+              "description": "Roasted/steamed wheat dumplings filled with seasonal vegetables or sweet bean paste. Quintessential Nagano street food.",
+              "cost": "200-350 yen each"
+            },
+            {
+              "name": "Nozawana Pickles",
+              "description": "Beloved Nagano pickle from leafy greens, seasoned with wasabi and shichimi. Crunchy with enhanced umami. Served with nearly every meal.",
+              "cost": "Included with meals"
+            },
+            {
+              "name": "Shinshu Beef",
+              "description": "Premium brand beef known for mellow aroma and soft texture. Some cows eat apples, giving a slightly sweet aftertaste. Served as sukiyaki, shabu-shabu, steak.",
+              "cost": "3,000-8,000 yen for restaurant dish"
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "March weather: daytime 7-10°C, nights below freezing. Heavy snowpack in mountains.",
+            "Korakukan: 1.6km snowy forest walk required — waterproof boots and crampons essential.",
+            "Snow Monkey Pass (5,100 yen) covers rail, bus, and park entry — good value for a day trip.",
+            "Store heavy luggage at Nagano Station coin lockers if staying at Korakukan."
+          ],
+          "suggestedItinerary": [
+            "Day 1 (Mar 16): Shinkansen to Nagano → Zenko-ji Temple + Nakamise-dori → Yawataya spice shop → Train to Yudanaka → check into ryokan → evening onsen",
+            "Day 2 (Mar 17): Monkey Park at 9 AM opening → afternoon relaxation → Shibu Onsen 9-bath pilgrimage in evening → kaiseki dinner",
+            "Day 3 (Mar 18): Optional second monkey park visit OR sake tasting → Train to Nagano → Shinkansen to Kyoto (~3.5 hrs) → arrive evening"
+          ]
+        },
+        {
+          "name": "Kyoto",
+          "dates": "Mar 19-21",
+          "lat": 35.0116,
+          "lng": 135.7681,
+          "description": "Japan's cultural heart — 3 nights exploring ancient temples, bamboo groves, geisha districts, and riverside dining alleys, all by bicycle on the flat city grid. Includes a day trip to Nara to meet 1,200 sacred deer.",
+          "transitInfo": {
+            "arrival": "From Nagano via Shinkansen (~3-3.5 hours)",
+            "departure": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)"
+          },
+          "activities": [
+            {
+              "name": "Fushimi Inari Shrine",
+              "category": "sightseeing",
+              "description": "Iconic shrine with thousands of vermillion torii gates winding up a mountainside. The most visited sight in Kyoto. The full hike takes 2-3 hours; the lower sections alone are stunning.",
+              "hours": "Open 24 hours",
+              "cost": "Free",
+              "timeNeeded": "1.5-3 hours",
+              "reservationRequired": false,
+              "tip": "Go early morning (before 8 AM) or evening to avoid crowds and for the most atmospheric photos."
+            },
+            {
+              "name": "Kinkaku-ji (Golden Pavilion)",
+              "category": "sightseeing",
+              "description": "Gold-leaf-covered pavilion reflected in a mirror pond — one of Japan's most iconic images. A Zen temple originally built as a retirement villa for a shogun.",
+              "hours": "9:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Arashiyama Bamboo Grove & Monkey Park",
+              "category": "sightseeing",
+              "description": "Towering bamboo stalks create an ethereal green tunnel. Nearby Iwatayama Monkey Park offers panoramic city views with wild monkeys. The surrounding area includes Tenryu-ji temple and the Togetsukyo Bridge.",
+              "hours": "Bamboo: always open; Monkey Park: 9 AM - 4:30 PM",
+              "cost": "Bamboo free; Monkey Park 550 yen",
+              "timeNeeded": "2-4 hours (full area)",
+              "reservationRequired": false,
+              "tip": "Arrive before 8 AM for the bamboo grove — it gets extremely crowded."
+            },
+            {
+              "name": "Kiyomizu-dera",
+              "category": "sightseeing",
+              "description": "Dramatic hillside temple famous for its large wooden terrace that juts out over a steep valley. Stunning views of Kyoto, especially with seasonal foliage. One of Kyoto's most celebrated temples.",
+              "hours": "6:00 AM - 6:00 PM",
+              "cost": "400 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false,
+              "tip": "Park your bike at the bottom — the approach streets are steep. Walk through the charming Higashiyama district to get there."
+            },
+            {
+              "name": "Ginkaku-ji (Silver Pavilion) & Philosopher's Path",
+              "category": "sightseeing",
+              "description": "Understated Zen temple with immaculate sand garden and moss-covered grounds. From here, the Philosopher's Path is a 2km canal-side walk lined with cherry trees and small cafes.",
+              "hours": "8:30 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "1-2 hours (including path)",
+              "reservationRequired": false,
+              "tip": "The Philosopher's Path is one of Kyoto's best cherry blossom spots — may see early blooms late March."
+            },
+            {
+              "name": "Nijo Castle",
+              "category": "sightseeing",
+              "description": "UNESCO World Heritage Edo-period castle with famous 'nightingale floors' that squeak to warn of intruders. Elaborate painted screens and beautiful surrounding gardens.",
+              "hours": "8:45 AM - 5:00 PM",
+              "cost": "1,300 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Gion District Walk",
+              "category": "sightseeing",
+              "description": "Kyoto's famous geisha district with traditional wooden machiya townhouses, exclusive tea houses, and atmospheric stone-paved lanes. Best at dusk when you may glimpse geiko or maiko.",
+              "hours": "Always accessible; best at dusk",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours",
+              "tip": "Photography ban on some side streets (10,000 yen fine). Respect the privacy of geiko and maiko."
+            },
+            {
+              "name": "Nara Day Trip",
+              "category": "day-trip",
+              "description": "Japan's first capital — home to 1,200 sacred free-roaming deer who bow for crackers, the enormous Great Buddha at Todai-ji, and Kasuga Taisha shrine with thousands of stone lanterns.",
+              "hours": "Full day trip (5-7 hours)",
+              "cost": "Train ~760 yen each way; temples 600 yen each",
+              "timeNeeded": "5-7 hours",
+              "reservationRequired": false,
+              "route": "Arrive before 10 AM. Kasuga Taisha → Nigatsu-do (elevated views) → Todai-ji & Great Buddha → Nara Deer Park → Kofuku-ji Pagoda → Higashimuki shopping street",
+              "transit": "Kintetsu Limited Express from Kyoto (~35 min, 760 yen). Arrives at Kintetsu-Nara Station, 5-min walk to deer park.",
+              "tip": "Buy 2 packs of deer crackers (shika senbei, 200 yen each) — they go fast. Note: Kofuku-ji pagoda under renovation scaffolding until 2031."
+            },
+            {
+              "name": "Ryoan-ji",
+              "category": "sightseeing",
+              "description": "Home to Japan's most famous Zen rock garden — 15 stones arranged on raked gravel so that only 14 are visible from any angle. A masterpiece of meditative simplicity.",
+              "hours": "8:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Nanzen-ji",
+              "category": "sightseeing",
+              "description": "Impressive Zen temple complex with a massive sanmon gate, beautiful sub-temples, and a picturesque Roman-style brick aqueduct running through the grounds.",
+              "hours": "8:40 AM - 5:00 PM",
+              "cost": "600 yen (Sanmon gate)",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            }
+          ],
+          "food": [
+            {
+              "name": "Nishiki Market",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Five-block covered market street known as 'Kyoto's Kitchen.' Over 100 vendors selling fresh seafood, pickles, sweets, matcha products, and street food.",
+              "cuisine": "Market / street food",
+              "cost": "100-500 yen per item",
+              "hours": "Most stalls 9 AM - 6 PM"
+            },
+            {
+              "name": "Kikunoi Honten",
+              "neighborhood": "Higashiyama",
+              "description": "Three-Michelin-star kaiseki restaurant headed by Yoshihiro Murata, one of Japan's most respected chefs. The pinnacle of Kyoto cuisine.",
+              "cuisine": "Kaiseki",
+              "cost": "15,000-35,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Guilo Guilo Hitoshina",
+              "neighborhood": "Shijo area",
+              "description": "Affordable modern kaiseki — creative multi-course dining at a fraction of the price. Counter seating with an open kitchen. Great for couples.",
+              "cuisine": "Modern kaiseki",
+              "cost": "4,000-6,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Pontocho Dining Alley",
+              "neighborhood": "Pontocho",
+              "description": "Atmospheric narrow alley running parallel to the Kamo River, lined with restaurants, bars, and tea houses. Many have riverside terraces.",
+              "cuisine": "Various",
+              "cost": "Varies by restaurant",
+              "tip": "Try Kichi Kichi for theatrical omurice or Kishimoto for riverside dining."
+            },
+            {
+              "name": "Nanzen-ji Junsei (Yudofu)",
+              "neighborhood": "Near Nanzen-ji",
+              "description": "Traditional tofu restaurant in a beautiful garden setting near Nanzen-ji temple. Kyoto's signature yudofu (simmered tofu) in elegant courses.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person",
+              "reservationRequired": false
+            },
+            {
+              "name": "Shoraian (Arashiyama)",
+              "neighborhood": "Arashiyama",
+              "description": "Tofu kaiseki restaurant with views overlooking the Oi River and Togetsukyo Bridge. Perfect lunch stop during Arashiyama exploration.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person",
+              "reservationRequired": true
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Bee's Knees",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Speakeasy-style bar on the World's 50 Best Bars list. Excellent craft cocktails in an intimate setting.",
+              "cost": "1,500-2,500 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "L'Escamoteur",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Magic-themed bar where the bartender performs tricks while mixing drinks. Unique and entertaining experience.",
+              "cost": "1,500-2,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Sake Bar Asakura",
+              "neighborhood": "Downtown Kyoto",
+              "description": "English-speaking owner who educates guests about sake. Curated selection with knowledgeable pairings.",
+              "cost": "2,000-4,000 yen/person",
+              "reservationRequired": false
+            },
+            {
+              "name": "Bar Rocking Chair",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Japanese-ingredient cocktails using seasonal and local produce. Creative drinks in a cozy atmosphere.",
+              "cost": "1,500-2,500 yen/cocktail",
+              "reservationRequired": false
+            }
+          ],
+          "biking": {
+            "recommendation": "Kyoto Cycling Tour Project (KCTP) — most popular, by Kyoto Station. Standard bikes 1,000 yen/day, multiple return locations, English staff, free cycling maps.",
+            "alternatives": ["J-Cycle: 800 yen/day, cheapest option", "Kyoto Eco Trip: 2,400 yen/day for e-bikes, early 6:30 AM pickup"],
+            "rules": ["Ride on the left", "Park only in designated spots (3,500 yen impound fee)", "Park bike and walk at steep areas like Kiyomizu-dera", "Night riding without a light is illegal"],
+            "bestRoutes": ["Philosopher's Path (Ginkaku-ji to Nanzen-ji)", "Kamo River cycling path", "Arashiyama via riverside paths", "Northern temples circuit (Kinkaku-ji → Ryoan-ji → Ninna-ji)"]
+          },
+          "tips": [
+            "Stay between Kyoto Station and Shijo-dori for best location. Shijo-Kawaramachi area recommended.",
+            "Cherry blossoms: first bloom forecast March 24-25. You may see early-blooming varieties and plum blossoms.",
+            "Nara day trip: take Kintetsu train (35 min, 760 yen) — faster and drops you closer to the park than JR.",
+            "Gion geisha etiquette: photography banned on some side streets (10,000 yen fine). Don't approach or touch geiko/maiko."
+          ],
+          "suggestedItinerary": [
+            "Day 1 (Mar 19): Arrive from Nagano → Rent bikes at KCTP → Fushimi Inari (afternoon, less crowded) → Gion district walk at dusk → Pontocho dinner → sake bar",
+            "Day 2 (Mar 20): Nara day trip — depart 9 AM, Kasuga Taisha → Todai-ji → Deer Park → return by 4 PM → evening in Kyoto (Nishiki Market area)",
+            "Day 3 (Mar 21): Arashiyama morning (bamboo grove before 8 AM, Monkey Park, Shoraian lunch) → afternoon Kinkaku-ji & Ryoan-ji → Kiyomizu-dera at sunset → farewell dinner at Guilo Guilo or Kikunoi"
+          ]
+        },
+        {
+          "name": "Tokyo (Return)",
+          "dates": "Mar 22-23",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "One final night in Tokyo — catch the very first cherry blossoms (first bloom forecast: March 21), revisit favorite spots, and soak up the city one last time before flying home.",
+          "transitInfo": {
+            "arrival": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)",
+            "departure": "To Narita Airport for flight home March 24"
+          },
+          "activities": [
+            {
+              "name": "Early Cherry Blossoms",
+              "category": "nature",
+              "description": "First bloom forecast is March 21 — your return coincides with the first cherry blossoms opening. Visit Yoyogi Park, Shinjuku Gyoen, or Ueno Park to see the earliest blooms.",
+              "cost": "Shinjuku Gyoen 500 yen; others free",
+              "tip": "Shinjuku Gyoen has 1,000+ trees of 65 varieties — some early types may already be in partial bloom."
+            },
+            {
+              "name": "Revisit Favorites or Fill Gaps",
+              "category": "sightseeing",
+              "description": "Use this day for anything missed during your first visit — teamLab Planets, Akihabara, Ginza shopping, or a second round of favorite restaurants.",
+              "tip": "This is also a good day for souvenir shopping and packing."
+            }
+          ],
+          "food": [
+            {
+              "name": "Farewell Dinner",
+              "description": "Return to your favorite from the first visit, or try somewhere new — Omoide Yokocho, a special omakase, or one last bowl of ramen."
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "Pack the night before — leave time for morning activities before heading to the airport.",
+            "Narita Express from Shibuya/Shinjuku takes 75-90 minutes. Allow 3 hours before your flight."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alpine-heritage",
+      "name": "Alpine Heritage",
+      "tagline": "Edo-era charm, world-class wagyu, sake breweries, and a UNESCO fairy-tale village",
+      "color": "#8B4513",
+      "icon": "🏔️",
+      "natureCost": "~$780-907/person for 3 nights",
+      "destinations": [
+        {
+          "name": "Tokyo",
+          "dates": "Mar 13-15",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "Japan's electrifying capital — 2.5 days of temples, street food, neon-lit nightlife, and world-class bars. Arriving at Narita at 4:40 PM, you'll be in Shibuya or Shinjuku by 7:30 PM for your first Tokyo evening.",
+          "transitInfo": {
+            "arrival": "Narita Express to Shibuya/Shinjuku (~75-90 min, 3,250 yen). Trains every 30 min until ~9:45 PM.",
+            "departure": "Tokaido Shinkansen Tokyo → Nagoya (~1 hr 40 min), then JR Hida Limited Express Nagoya → Takayama (~2 hr 30 min). Total ~4 hours, 15,860 yen."
+          },
+          "activities": [
+            {
+              "name": "Meiji Shrine",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Tokyo's most important Shinto shrine set in a 170-acre forest. Walking through the massive torii gate transports you from the city into tranquil woods.",
+              "hours": "~6:20 AM - 5:40 PM (March)",
+              "cost": "Free (Inner Garden 500 yen)",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Senso-ji Temple",
+              "category": "sightseeing",
+              "neighborhood": "Asakusa",
+              "description": "Tokyo's oldest temple (645 AD). The approach through the iconic Thunder Gate leads to a 250-meter shopping street with traditional snacks and souvenirs.",
+              "hours": "Grounds 24hr; Main Hall 6:30 AM - 5:00 PM",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false,
+              "tip": "Visit early morning for fewer crowds. Beautifully lit at night."
+            },
+            {
+              "name": "Tokyo Skytree",
+              "category": "sightseeing",
+              "neighborhood": "Sumida",
+              "description": "Japan's tallest structure at 634 meters with panoramic views of all Tokyo and Mt. Fuji on clear days. Combine with a Senso-ji visit.",
+              "hours": "10:00 AM - 10:00 PM",
+              "cost": "2,400-3,800 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Shibuya Crossing & Shibuya Sky",
+              "category": "sightseeing",
+              "neighborhood": "Shibuya",
+              "description": "The world's busiest pedestrian crossing with up to 3,000 people per cycle. Shibuya Sky observation deck (229m) offers stunning 360° views — book a sunset time slot.",
+              "hours": "Crossing: always; Sky: 10 AM - 10:30 PM",
+              "cost": "Crossing free; Sky 2,200 yen advance",
+              "timeNeeded": "1-1.5 hours combined",
+              "reservationRequired": true
+            },
+            {
+              "name": "teamLab Planets",
+              "category": "sightseeing",
+              "neighborhood": "Toyosu",
+              "description": "Immersive digital art museum where you walk barefoot through water, mirrors, and digital installations. Closing in 2027 — limited-time opportunity.",
+              "hours": "8:30 AM - 10:00 PM",
+              "cost": "3,800 yen",
+              "timeNeeded": "1.5-2.5 hours",
+              "reservationRequired": true,
+              "tip": "Wear shorts or pants that roll up (you wade through water)."
+            },
+            {
+              "name": "Imperial Palace East Gardens",
+              "category": "sightseeing",
+              "neighborhood": "Chiyoda",
+              "description": "Publicly accessible palace grounds built on former Edo Castle defenses. Beautiful Japanese gardens, historical gates, and stone walls.",
+              "hours": "9:00 AM - 5:00 PM (closed Mon & Fri)",
+              "cost": "Free",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Harajuku & Takeshita Street",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Tokyo's fashion and youth culture epicenter. A 400-meter lane packed with boutiques, crepe stands, character cafes, and pop-culture shops.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Akihabara Electric Town",
+              "category": "sightseeing",
+              "neighborhood": "Akihabara",
+              "description": "Tokyo's anime, gaming, and electronics mecca. Multi-story arcades, figure shops, retro game stores, and massive electronics retailers.",
+              "hours": "Most shops 10 AM - 8 PM; arcades later",
+              "cost": "Free to explore",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Ginza District",
+              "category": "sightseeing",
+              "neighborhood": "Ginza",
+              "description": "Tokyo's most elegant shopping district with flagship luxury stores, world-class restaurants, and cultural attractions.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            }
+          ],
+          "food": [
+            {
+              "name": "Omoide Yokocho (Memory Lane)",
+              "neighborhood": "Shinjuku",
+              "description": "Atmospheric narrow alley of tiny yakitori shacks dating to the post-war era.",
+              "cuisine": "Yakitori, izakaya",
+              "cost": "3,000-5,000 yen/person"
+            },
+            {
+              "name": "Ichiran Ramen",
+              "neighborhood": "Shibuya",
+              "description": "Iconic solo-booth tonkotsu ramen with fully customizable bowls.",
+              "cuisine": "Ramen",
+              "cost": "1,000-1,500 yen"
+            },
+            {
+              "name": "Sushi Matsumoto",
+              "neighborhood": "Shibuya",
+              "description": "Intimate omakase sushi counter. Great date-night spot with excellent value.",
+              "cuisine": "Sushi omakase",
+              "cost": "Lunch ~5,000 yen; Dinner ~11,000 yen",
+              "reservationRequired": true
+            },
+            {
+              "name": "Uoshin",
+              "neighborhood": "Shinjuku",
+              "description": "Popular casual izakaya famous for fresh seafood and generous 1,000-yen sashimi platters.",
+              "cuisine": "Seafood izakaya",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Sushi no Midori",
+              "neighborhood": "Ginza",
+              "description": "Excellent sushi at remarkably reasonable Ginza prices.",
+              "cuisine": "Sushi",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Tsuta (Michelin-Starred Ramen)",
+              "neighborhood": "Yoyogi-Uehara",
+              "description": "World's first Michelin-starred ramen with truffle oil shoyu soba.",
+              "cuisine": "Ramen",
+              "cost": "1,500-2,000 yen"
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Golden Gai",
+              "neighborhood": "Shinjuku",
+              "description": "Six narrow alleys with 200+ tiny themed bars. Start at Albatross or The Open Book.",
+              "cost": "3,000-8,000 yen/evening"
+            },
+            {
+              "name": "Bar Benfiddich",
+              "neighborhood": "Shinjuku",
+              "description": "#18 on World's 50 Best Bars. Farm-to-glass cocktails with foraged ingredients.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Bar High Five",
+              "neighborhood": "Ginza",
+              "description": "One of Asia's most acclaimed cocktail bars. Bespoke drinks crafted to your preferences.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Gen Yamamoto",
+              "neighborhood": "Azabu-Juban",
+              "description": "Omakase cocktail tasting with seasonal Japanese produce. Culinary art in liquid form.",
+              "cost": "5,000-8,000 yen/tasting",
+              "reservationRequired": true
+            },
+            {
+              "name": "Ce La Vi Tokyo",
+              "neighborhood": "Shibuya",
+              "description": "Glamorous rooftop bar with sweeping Shibuya skyline views.",
+              "cost": "1,500+ yen/cocktail"
+            }
+          ],
+          "tips": [
+            "Cash is still important — carry 10,000-20,000 yen. 7-Eleven ATMs accept foreign cards.",
+            "No tipping anywhere in Japan.",
+            "Last trains around midnight-12:30 AM.",
+            "Weather mid-March: highs 14-16°C, lows 5-8°C. Layers and light jacket.",
+            "Download Google Translate for camera function — great for menus."
+          ],
+          "suggestedPairings": [
+            "Harajuku + Shibuya: Meiji Shrine → Yoyogi Park → Takeshita Street → Shibuya Crossing → Shibuya Sky (sunset)",
+            "Asakusa + Skytree: Senso-ji (morning) → Nakamise shopping → Tokyo Skytree",
+            "Shinjuku Evening: Omoide Yokocho (dinner) → Golden Gai (bars) → Bar Benfiddich",
+            "Ginza: Imperial Palace Gardens → Ginza stroll → Sushi no Midori → Bar High Five"
+          ]
+        },
+        {
+          "name": "Takayama",
+          "dates": "Mar 16-18",
+          "lat": 36.1400,
+          "lng": 137.2521,
+          "description": "A beautifully preserved Edo-era town in the Japanese Alps — 'Little Kyoto of the Alps.' Three nights of sake brewery hopping, world-class Hida beef, morning markets, and a day trip to the UNESCO fairy-tale village of Shirakawa-go.",
+          "transitInfo": {
+            "arrival": "Tokaido Shinkansen Tokyo → Nagoya (~1 hr 40 min), then JR Hida Limited Express → Takayama (~2 hr 30 min). Total ~4 hours, 15,860 yen.",
+            "departure": "JR Hida Limited Express Takayama → Nagoya (~2 hr 30 min), then Shinkansen → Kyoto (~35 min). Total ~3 hours."
+          },
+          "activities": [
+            {
+              "name": "Sanmachi Suji (Old Town)",
+              "category": "sightseeing",
+              "description": "Three narrow lanes of preserved Edo-period merchant houses. Dark wooden facades house sake breweries (marked by cedar ball decorations), craft shops, cafes, and restaurants. Feels like stepping back to the samurai era.",
+              "hours": "Streets always open; shops 9-10 AM to 5-6 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "2-4 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Sake Brewery Tasting Tour",
+              "category": "food-drink",
+              "description": "Six historic breweries (100+ years each) clustered in the old town within blocks of each other. Hirase (400 years old, guided tours + 5-sake tasting) and Funasaka (self-serve tasting machines) are highlights.",
+              "cost": "Free to ~200 yen per brewery",
+              "timeNeeded": "1.5-3 hours",
+              "reservationRequired": false,
+              "tip": "Look for sugidama (cedar balls) hanging outside — they signal a brewery."
+            },
+            {
+              "name": "Morning Markets",
+              "category": "shopping",
+              "description": "Two centuries-old daily markets: Miyagawa (larger, along the river) and Jinya-mae (charming, by the government house). Fresh produce, handmade crafts, Sarubobo dolls, and street food.",
+              "hours": "8:00 AM - 12:00 PM (March hours)",
+              "cost": "Free to browse; food 200-500 yen",
+              "timeNeeded": "1-2 hours",
+              "tip": "Arrive 8-9 AM for best interaction with locals."
+            },
+            {
+              "name": "Shirakawa-go Day Trip",
+              "category": "day-trip",
+              "description": "UNESCO World Heritage village of thatched-roof gassho-zukuri farmhouses, some 250+ years old. In mid-March, snow blankets rooftops creating a fairy-tale scene. The Shiroyama Observation Deck offers the iconic panoramic view.",
+              "hours": "Full half-day trip",
+              "cost": "Bus round trip ~4,600 yen; farmhouse museums 300-600 yen",
+              "timeNeeded": "4-6 hours including transit",
+              "reservationRequired": true,
+              "tip": "Book bus tickets in advance. Buses can be delayed 2+ hours during snow. Allow buffer time."
+            },
+            {
+              "name": "Takayama Jinya",
+              "category": "sightseeing",
+              "description": "The only remaining Edo-period provincial government building in Japan. Includes main hall, court room, rice storehouse, and garden. Beautifully preserved.",
+              "hours": "8:45 AM - 5:00 PM",
+              "cost": "440 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Hida Folk Village",
+              "category": "sightseeing",
+              "description": "Open-air museum with 30+ traditional houses relocated from around the Hida region, including gassho-zukuri thatched-roof structures. Set on a hillside with mountain views.",
+              "hours": "8:30 AM - 5:00 PM",
+              "cost": "700 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Hida Beef Street Food Tour",
+              "category": "food-drink",
+              "description": "Wander the old town sampling Hida beef in every form: beef sushi on your hand, grilled skewers, croquettes, and beef buns. No expensive restaurant needed.",
+              "cost": "1,500-3,000 yen total",
+              "timeNeeded": "1-2 hours"
+            },
+            {
+              "name": "Matsuki-ushi (A5 Hida Beef Dinner)",
+              "category": "food-drink",
+              "description": "Premium restaurant using only A5-rank Hida beef, char-grilled over locally produced charcoal. The ultimate Hida beef experience.",
+              "cost": "5,000-15,000 yen/person",
+              "reservationRequired": true
+            }
+          ],
+          "food": [
+            {
+              "name": "Hida Beef (Hida-gyu)",
+              "description": "One of Japan's top wagyu brands, comparable to Kobe beef. Beautifully marbled with rich, buttery flavor. Try as street sushi, grilled skewers, or sit-down steak.",
+              "cost": "Street food 300-800 yen; restaurant 3,000-15,000+ yen"
+            },
+            {
+              "name": "Mitarashi Dango",
+              "description": "Chewy rice dumplings on skewers with savory (not sweet) soy sauce glaze — Takayama's distinct version. Best at Jinya Dango near the morning market.",
+              "cost": "100-300 yen per skewer"
+            },
+            {
+              "name": "Hoba Miso",
+              "description": "Miso paste mixed with vegetables, grilled on a dried magnolia leaf over charcoal. The aromatic leaf infuses the miso with subtle smokiness. Often paired with Hida beef.",
+              "cost": "500-1,500 yen"
+            },
+            {
+              "name": "Takayama Ramen",
+              "description": "Signature thin curly noodles in light soy sauce broth. Lighter and more delicate than most regional styles. Top pick: Menya Shirakawa (arrive early — always a queue).",
+              "cost": "800-1,200 yen"
+            },
+            {
+              "name": "Gohei Mochi",
+              "description": "Grilled rice cakes coated with sweet miso or walnut sauce. Found at morning markets and throughout old town.",
+              "cost": "200-400 yen"
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "March weather: daytime 5-10°C, nights below freezing. Pack warm layers and waterproof jacket.",
+            "Shirakawa-go bus: book advance tickets, especially for specific departure times.",
+            "Most old town shops close by 5-6 PM — plan your evening around ryokan dining.",
+            "Free station shuttle offered by most ryokans — confirm when booking."
+          ],
+          "suggestedItinerary": [
+            "Day 1 (Mar 16): Train from Tokyo (~4 hrs via Nagoya) → Check into ryokan → Sanmachi old town exploration → Sake brewery tasting (Hirase, Funasaka) → Hida beef street food → Ryokan kaiseki dinner",
+            "Day 2 (Mar 17): Miyagawa Morning Market (8 AM) → mitarashi dango → Bus to Shirakawa-go → UNESCO village exploration → Shiroyama Observation Deck → Return → Matsuki-ushi dinner (A5 beef) → Private onsen",
+            "Day 3 (Mar 18): Morning market last purchases → Hida Folk Village → Takayama ramen at Menya Shirakawa → Train to Kyoto (~3 hrs via Nagoya) → Arrive evening"
+          ]
+        },
+        {
+          "name": "Kyoto",
+          "dates": "Mar 19-21",
+          "lat": 35.0116,
+          "lng": 135.7681,
+          "description": "Japan's cultural heart — 3 nights exploring ancient temples, bamboo groves, geisha districts, and riverside dining alleys, all by bicycle on the flat city grid. Includes a day trip to Nara to meet 1,200 sacred deer.",
+          "transitInfo": {
+            "arrival": "From Takayama via Nagoya (~3 hours total)",
+            "departure": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)"
+          },
+          "activities": [
+            {
+              "name": "Fushimi Inari Shrine",
+              "category": "sightseeing",
+              "description": "Iconic shrine with thousands of vermillion torii gates winding up a mountainside. The full hike takes 2-3 hours; lower sections alone are stunning.",
+              "hours": "Open 24 hours",
+              "cost": "Free",
+              "timeNeeded": "1.5-3 hours",
+              "reservationRequired": false,
+              "tip": "Go early morning (before 8 AM) or evening."
+            },
+            {
+              "name": "Kinkaku-ji (Golden Pavilion)",
+              "category": "sightseeing",
+              "description": "Gold-leaf pavilion reflected in a mirror pond — one of Japan's most iconic images.",
+              "hours": "9:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Arashiyama Bamboo Grove & Monkey Park",
+              "category": "sightseeing",
+              "description": "Towering bamboo creating an ethereal green tunnel. Nearby monkey park has panoramic views with wild monkeys.",
+              "hours": "Bamboo: always; Monkey Park: 9 AM - 4:30 PM",
+              "cost": "Bamboo free; Monkey Park 550 yen",
+              "timeNeeded": "2-4 hours",
+              "reservationRequired": false,
+              "tip": "Arrive before 8 AM for the bamboo grove."
+            },
+            {
+              "name": "Kiyomizu-dera",
+              "category": "sightseeing",
+              "description": "Dramatic hillside temple with a large wooden terrace jutting over a valley. Stunning views of Kyoto.",
+              "hours": "6:00 AM - 6:00 PM",
+              "cost": "400 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false,
+              "tip": "Park bike at the bottom — approach streets are steep."
+            },
+            {
+              "name": "Ginkaku-ji & Philosopher's Path",
+              "category": "sightseeing",
+              "description": "Zen temple with immaculate sand garden, leading to a 2km canal-side cherry tree walk.",
+              "hours": "8:30 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Nijo Castle",
+              "category": "sightseeing",
+              "description": "UNESCO Edo-period castle with 'nightingale floors' that squeak to warn of intruders. Elaborate painted screens and gardens.",
+              "hours": "8:45 AM - 5:00 PM",
+              "cost": "1,300 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Gion District Walk",
+              "category": "sightseeing",
+              "description": "Kyoto's geisha district with traditional wooden machiya townhouses and atmospheric stone-paved lanes. Best at dusk.",
+              "hours": "Always accessible; best at dusk",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours"
+            },
+            {
+              "name": "Nara Day Trip",
+              "category": "day-trip",
+              "description": "Japan's first capital with 1,200 sacred deer, the Great Buddha at Todai-ji, and Kasuga Taisha's thousands of stone lanterns.",
+              "hours": "Full day (5-7 hours)",
+              "cost": "Train ~760 yen each way; temples 600 yen each",
+              "timeNeeded": "5-7 hours",
+              "route": "Kasuga Taisha → Nigatsu-do → Todai-ji → Deer Park → Kofuku-ji → Higashimuki shopping",
+              "transit": "Kintetsu from Kyoto (~35 min, 760 yen)"
+            },
+            {
+              "name": "Ryoan-ji",
+              "category": "sightseeing",
+              "description": "Japan's most famous Zen rock garden — 15 stones on raked gravel, only 14 visible from any angle.",
+              "hours": "8:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Nanzen-ji",
+              "category": "sightseeing",
+              "description": "Zen temple complex with massive sanmon gate and a picturesque Roman-style brick aqueduct.",
+              "hours": "8:40 AM - 5:00 PM",
+              "cost": "600 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            }
+          ],
+          "food": [
+            {
+              "name": "Nishiki Market",
+              "neighborhood": "Downtown Kyoto",
+              "description": "'Kyoto's Kitchen' — five-block covered market with 100+ vendors selling seafood, pickles, matcha products, and street food.",
+              "cuisine": "Market / street food",
+              "cost": "100-500 yen per item"
+            },
+            {
+              "name": "Kikunoi Honten",
+              "neighborhood": "Higashiyama",
+              "description": "Three-Michelin-star kaiseki. The pinnacle of Kyoto cuisine.",
+              "cuisine": "Kaiseki",
+              "cost": "15,000-35,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Guilo Guilo Hitoshina",
+              "neighborhood": "Shijo area",
+              "description": "Affordable modern kaiseki at a fraction of the price. Open kitchen counter seating.",
+              "cuisine": "Modern kaiseki",
+              "cost": "4,000-6,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Pontocho Dining Alley",
+              "neighborhood": "Pontocho",
+              "description": "Atmospheric narrow alley along the Kamo River with restaurants, bars, and riverside terraces.",
+              "cuisine": "Various"
+            },
+            {
+              "name": "Nanzen-ji Junsei (Yudofu)",
+              "neighborhood": "Near Nanzen-ji",
+              "description": "Traditional tofu restaurant in a beautiful garden setting. Kyoto's signature simmered tofu.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person"
+            },
+            {
+              "name": "Shoraian (Arashiyama)",
+              "neighborhood": "Arashiyama",
+              "description": "Tofu kaiseki with river and bridge views. Perfect Arashiyama lunch.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person"
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Bee's Knees",
+              "neighborhood": "Downtown Kyoto",
+              "description": "World's 50 Best Bars speakeasy with excellent craft cocktails.",
+              "cost": "1,500-2,500 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "L'Escamoteur",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Magic-themed bar with bartender performing tricks while mixing drinks.",
+              "cost": "1,500-2,000 yen/cocktail"
+            },
+            {
+              "name": "Sake Bar Asakura",
+              "neighborhood": "Downtown Kyoto",
+              "description": "English-speaking owner who educates guests about sake with curated pairings.",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Bar Rocking Chair",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Japanese-ingredient seasonal cocktails in a cozy atmosphere.",
+              "cost": "1,500-2,500 yen/cocktail"
+            }
+          ],
+          "biking": {
+            "recommendation": "KCTP — 1,000 yen/day, by Kyoto Station, English staff, free cycling maps.",
+            "alternatives": ["J-Cycle: 800 yen/day", "Kyoto Eco Trip: e-bikes 2,400 yen/day"],
+            "rules": ["Ride on the left", "Designated parking only (3,500 yen impound)", "Walk at steep areas"],
+            "bestRoutes": ["Philosopher's Path", "Kamo River path", "Arashiyama riverside", "Northern temples circuit"]
+          },
+          "tips": [
+            "Stay between Kyoto Station and Shijo-dori. Shijo-Kawaramachi area recommended.",
+            "Cherry blossoms: first bloom March 24-25. May see early varieties and plum blossoms.",
+            "Nara day trip: Kintetsu train (35 min, 760 yen) is best.",
+            "Gion photography ban on side streets (10,000 yen fine)."
+          ],
+          "suggestedItinerary": [
+            "Day 1 (Mar 19): Arrive from Takayama → Rent bikes → Fushimi Inari (afternoon) → Gion at dusk → Pontocho dinner → sake bar",
+            "Day 2 (Mar 20): Nara day trip (depart 9 AM, Kasuga Taisha → Todai-ji → Deer Park → return 4 PM) → evening in Kyoto",
+            "Day 3 (Mar 21): Arashiyama (bamboo, monkey park, Shoraian lunch) → Kinkaku-ji & Ryoan-ji → Kiyomizu-dera sunset → farewell dinner"
+          ]
+        },
+        {
+          "name": "Tokyo (Return)",
+          "dates": "Mar 22-23",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "One final night in Tokyo — catch the very first cherry blossoms (first bloom forecast: March 21), revisit favorites, and soak up the city one last time.",
+          "transitInfo": {
+            "arrival": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)",
+            "departure": "To Narita Airport for flight home March 24"
+          },
+          "activities": [
+            {
+              "name": "Early Cherry Blossoms",
+              "category": "nature",
+              "description": "First bloom forecast March 21. Visit Yoyogi Park, Shinjuku Gyoen, or Ueno Park for the first opening blossoms.",
+              "cost": "Shinjuku Gyoen 500 yen; others free"
+            },
+            {
+              "name": "Revisit Favorites or Fill Gaps",
+              "category": "sightseeing",
+              "description": "Catch anything missed from the first visit. Good day for souvenir shopping."
+            }
+          ],
+          "food": [
+            {
+              "name": "Farewell Dinner",
+              "description": "Return to a favorite or try somewhere new for one last Tokyo meal."
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "Pack the night before. Allow 3 hours before flight for Narita Express + airport."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-springs-fuji",
+      "name": "Hot Springs & Fuji",
+      "tagline": "Luxury onsen ryokans, Mt. Fuji views, pirate ship cruises, and world-class art",
+      "color": "#D4436B",
+      "icon": "🗻",
+      "natureCost": "~$807-1,100/person for 3 nights",
+      "destinations": [
+        {
+          "name": "Tokyo",
+          "dates": "Mar 13-15",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "Japan's electrifying capital — 2.5 days of temples, street food, neon-lit nightlife, and world-class bars. Arriving at Narita at 4:40 PM, you'll be in Shibuya or Shinjuku by 7:30 PM for your first Tokyo evening.",
+          "transitInfo": {
+            "arrival": "Narita Express to Shibuya/Shinjuku (~75-90 min, 3,250 yen). Trains every 30 min until ~9:45 PM.",
+            "departure": "Odakyu Romancecar from Shinjuku to Hakone-Yumoto (~85 min, 2,470 yen). Scenic ride through suburbs into mountains."
+          },
+          "activities": [
+            {
+              "name": "Meiji Shrine",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Tokyo's most important Shinto shrine set in a 170-acre forest.",
+              "hours": "~6:20 AM - 5:40 PM (March)",
+              "cost": "Free (Inner Garden 500 yen)",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Senso-ji Temple",
+              "category": "sightseeing",
+              "neighborhood": "Asakusa",
+              "description": "Tokyo's oldest temple (645 AD) with iconic Thunder Gate and 250-meter shopping street.",
+              "hours": "Grounds 24hr; Main Hall 6:30 AM - 5:00 PM",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Tokyo Skytree",
+              "category": "sightseeing",
+              "neighborhood": "Sumida",
+              "description": "Japan's tallest structure at 634 meters with panoramic views.",
+              "hours": "10:00 AM - 10:00 PM",
+              "cost": "2,400-3,800 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Shibuya Crossing & Shibuya Sky",
+              "category": "sightseeing",
+              "neighborhood": "Shibuya",
+              "description": "World's busiest crossing. Shibuya Sky (229m) offers 360° views — book a sunset slot.",
+              "hours": "Crossing: always; Sky: 10 AM - 10:30 PM",
+              "cost": "Crossing free; Sky 2,200 yen",
+              "timeNeeded": "1-1.5 hours combined",
+              "reservationRequired": true
+            },
+            {
+              "name": "teamLab Planets",
+              "category": "sightseeing",
+              "neighborhood": "Toyosu",
+              "description": "Immersive digital art museum. Walk barefoot through water and digital installations. Closing 2027.",
+              "hours": "8:30 AM - 10:00 PM",
+              "cost": "3,800 yen",
+              "timeNeeded": "1.5-2.5 hours",
+              "reservationRequired": true
+            },
+            {
+              "name": "Imperial Palace East Gardens",
+              "category": "sightseeing",
+              "neighborhood": "Chiyoda",
+              "description": "Palace grounds on former Edo Castle. Beautiful gardens, gates, and stone walls.",
+              "hours": "9:00 AM - 5:00 PM (closed Mon & Fri)",
+              "cost": "Free",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Harajuku & Takeshita Street",
+              "category": "sightseeing",
+              "neighborhood": "Harajuku",
+              "description": "Fashion and youth culture epicenter with boutiques, crepe stands, and pop-culture shops.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Akihabara Electric Town",
+              "category": "sightseeing",
+              "neighborhood": "Akihabara",
+              "description": "Anime, gaming, and electronics mecca.",
+              "hours": "Most shops 10 AM - 8 PM",
+              "cost": "Free to explore",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Ginza District",
+              "category": "sightseeing",
+              "neighborhood": "Ginza",
+              "description": "Tokyo's most elegant shopping district.",
+              "hours": "Shops 10 AM - 8 PM",
+              "cost": "Free to walk",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            }
+          ],
+          "food": [
+            {
+              "name": "Omoide Yokocho (Memory Lane)",
+              "neighborhood": "Shinjuku",
+              "description": "Atmospheric narrow alley of tiny yakitori shacks.",
+              "cuisine": "Yakitori, izakaya",
+              "cost": "3,000-5,000 yen/person"
+            },
+            {
+              "name": "Ichiran Ramen",
+              "neighborhood": "Shibuya",
+              "description": "Iconic solo-booth tonkotsu ramen.",
+              "cuisine": "Ramen",
+              "cost": "1,000-1,500 yen"
+            },
+            {
+              "name": "Sushi Matsumoto",
+              "neighborhood": "Shibuya",
+              "description": "Intimate omakase counter. Excellent date-night value.",
+              "cuisine": "Sushi omakase",
+              "cost": "Lunch ~5,000 yen; Dinner ~11,000 yen",
+              "reservationRequired": true
+            },
+            {
+              "name": "Uoshin",
+              "neighborhood": "Shinjuku",
+              "description": "Popular izakaya with fresh seafood and 1,000-yen sashimi platters.",
+              "cuisine": "Seafood izakaya",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Sushi no Midori",
+              "neighborhood": "Ginza",
+              "description": "Excellent sushi at reasonable Ginza prices.",
+              "cuisine": "Sushi",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Tsuta (Michelin-Starred Ramen)",
+              "neighborhood": "Yoyogi-Uehara",
+              "description": "World's first Michelin-starred ramen.",
+              "cuisine": "Ramen",
+              "cost": "1,500-2,000 yen"
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Golden Gai",
+              "neighborhood": "Shinjuku",
+              "description": "Six alleys with 200+ tiny themed bars. Start at Albatross.",
+              "cost": "3,000-8,000 yen/evening"
+            },
+            {
+              "name": "Bar Benfiddich",
+              "neighborhood": "Shinjuku",
+              "description": "#18 on World's 50 Best Bars. Farm-to-glass cocktails.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Bar High Five",
+              "neighborhood": "Ginza",
+              "description": "One of Asia's best cocktail bars. Bespoke drinks.",
+              "cost": "2,000-3,000 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "Gen Yamamoto",
+              "neighborhood": "Azabu-Juban",
+              "description": "Omakase cocktail tasting with seasonal produce.",
+              "cost": "5,000-8,000 yen/tasting",
+              "reservationRequired": true
+            },
+            {
+              "name": "Ce La Vi Tokyo",
+              "neighborhood": "Shibuya",
+              "description": "Glamorous rooftop bar above Shibuya.",
+              "cost": "1,500+ yen/cocktail"
+            }
+          ],
+          "tips": [
+            "Cash is important — carry 10,000-20,000 yen. 7-Eleven ATMs accept foreign cards.",
+            "No tipping anywhere in Japan.",
+            "Last trains around midnight-12:30 AM.",
+            "Weather mid-March: highs 14-16°C, lows 5-8°C.",
+            "Download Google Translate camera function for menus."
+          ],
+          "suggestedPairings": [
+            "Harajuku + Shibuya: Meiji Shrine → Yoyogi Park → Takeshita Street → Shibuya Crossing → Shibuya Sky",
+            "Asakusa + Skytree: Senso-ji (morning) → Nakamise shopping → Tokyo Skytree",
+            "Shinjuku Evening: Omoide Yokocho (dinner) → Golden Gai (bars) → Bar Benfiddich",
+            "Ginza: Imperial Palace Gardens → Ginza stroll → Sushi no Midori → Bar High Five"
+          ]
+        },
+        {
+          "name": "Hakone",
+          "dates": "Mar 16-18",
+          "lat": 35.2326,
+          "lng": 139.1070,
+          "description": "Japan's classic onsen resort — luxury private baths with Mt. Fuji views, a volcanic valley, pirate ship cruises on a crater lake, world-class art museums, and the most romantic ryokan experience. The easiest and most relaxing nature option, just 85 minutes from Shinjuku.",
+          "transitInfo": {
+            "arrival": "Odakyu Romancecar from Shinjuku to Hakone-Yumoto (~85 min, 2,470 yen). Scenic ride. All reserved seats.",
+            "departure": "Hakone-Yumoto → Odawara (15-30 min), then Shinkansen Odawara → Kyoto (~2 hrs, ~11,000 yen). Easiest transit to Kyoto of all 3 options."
+          },
+          "activities": [
+            {
+              "name": "Hakone Sightseeing Loop",
+              "category": "sightseeing",
+              "description": "A chain of scenic transport modes linking Hakone's top sights: switchback mountain railway → cable car → ropeway gondola over volcanic valley → pirate ship on crater lake. One of Japan's most famous sightseeing routes.",
+              "cost": "Hakone Free Pass: 7,100 yen (2-day) or 7,500 yen (3-day) from Shinjuku. Includes Romancecar + all loop transport.",
+              "timeNeeded": "Full day (6-8 hours)",
+              "tip": "Buy the 3-Day Hakone Free Pass — covers everything including the Romancecar from Shinjuku."
+            },
+            {
+              "name": "Owakudani Volcanic Valley",
+              "category": "nature",
+              "description": "Active volcanic zone with sulfurous fumes, bubbling hot springs, and dramatically barren landscape. Home to the famous kuro-tamago (black eggs) said to add 7 years to your life.",
+              "hours": "9:00 AM - 4:15 PM",
+              "cost": "Included in loop; black eggs ~500 yen/5",
+              "timeNeeded": "30-60 minutes",
+              "tip": "Volcanic activity can cause temporary closures. Black eggs may sell out."
+            },
+            {
+              "name": "Lake Ashi Pirate Ship Cruise",
+              "category": "sightseeing",
+              "description": "Cruise across the scenic crater lake on elaborately designed pirate ships. On clear days, Mt. Fuji appears across the water. Three different ship designs.",
+              "hours": "~9:30 AM - 5:00 PM, every 30-40 min",
+              "cost": "Included with Free Pass",
+              "timeNeeded": "1-1.5 hours",
+              "tip": "Ride early morning for best Mt. Fuji views before clouds build."
+            },
+            {
+              "name": "Hakone Shrine",
+              "category": "sightseeing",
+              "description": "Power spot hidden in dense forest on Lake Ashi shores, famous for its vermillion torii gate appearing to float on the water. Revered for matchmaking blessings — especially meaningful for couples.",
+              "hours": "Grounds 24/7; amulets 8:15 AM - 5:00 PM",
+              "cost": "Free",
+              "timeNeeded": "45 min - 1 hour",
+              "tip": "Arrive early for photos at the lake torii — long queues form by mid-morning."
+            },
+            {
+              "name": "Hakone Open Air Museum",
+              "category": "art",
+              "description": "120+ sculptures in landscaped mountain gardens, including the Picasso Pavilion with ~300 works. Features a unique hot spring foot bath overlooking the valley.",
+              "hours": "9:00 AM - 5:00 PM",
+              "cost": "1,600 yen",
+              "timeNeeded": "1.5-2.5 hours",
+              "reservationRequired": false,
+              "tip": "Don't miss the Symphonic Sculpture (stained glass spiral tower) and the foot bath."
+            },
+            {
+              "name": "Pola Museum of Art",
+              "category": "art",
+              "description": "Stunning museum in a beech forest, built underground with glass and natural light. Monet, Renoir, Cezanne, Picasso. Nature trail with outdoor sculptures.",
+              "hours": "9:00 AM - 5:00 PM",
+              "cost": "2,200 yen",
+              "timeNeeded": "1.5-2 hours"
+            },
+            {
+              "name": "Hakone Venetian Glass Museum",
+              "category": "art",
+              "description": "Venetian glasswork in an Italian village-style garden with crystal trees and glass mosaics. Glass-making workshops available.",
+              "hours": "10:00 AM - 5:30 PM",
+              "cost": "1,800 yen",
+              "timeNeeded": "1-1.5 hours"
+            },
+            {
+              "name": "Hakone Checkpoint (Sekisho)",
+              "category": "sightseeing",
+              "description": "Reconstructed Edo-period checkpoint on the Tokaido highway. The only such checkpoint restored to original state in Japan.",
+              "timeNeeded": "30-45 minutes"
+            }
+          ],
+          "food": [
+            {
+              "name": "Kuro-Tamago (Black Eggs)",
+              "description": "Eggs boiled in sulfurous hot springs turn jet black. Said to add 7 years to your life. Quintessential Hakone snack.",
+              "cost": "~500 yen for 5 eggs"
+            },
+            {
+              "name": "Ryokan Kaiseki",
+              "description": "Multi-course Japanese haute cuisine (8-12 courses) at your ryokan featuring seasonal ingredients, beautifully presented. One of the highlights of the Hakone experience.",
+              "cost": "Included with ryokan stay"
+            },
+            {
+              "name": "Onsen Manju",
+              "description": "Warm steamed buns with sweet red bean paste. Classic onsen town treat, available fresh from shops near Hakone-Yumoto Station.",
+              "cost": "100-200 yen each"
+            },
+            {
+              "name": "Tofu Cuisine",
+              "description": "Fresh tofu made with pure mountain spring water. Served as yudofu, agedashi, or yuba in local restaurants.",
+              "cost": "1,000-3,000 yen"
+            },
+            {
+              "name": "Yosegi-zaiku Woodwork",
+              "description": "Not food but Hakone's famous craft — geometric wood mosaic. Puzzle boxes (himitsu-bako) are the signature souvenir.",
+              "cost": "Small items from 500 yen; puzzle boxes 2,000-10,000+ yen"
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "March weather: daytime 8-11°C, nights 2-5°C. Frequent rain (17.6 rain days). Waterproof gear essential.",
+            "Mt. Fuji is clearest in early morning — clouds build by afternoon.",
+            "Hakone Free Pass covers almost everything. Buy 3-day version.",
+            "Normal luggage is fine — no hiking trails required.",
+            "Most dining is at your ryokan (included). Plan accordingly."
+          ],
+          "accommodation": {
+            "topPick": {
+              "name": "Hakone Hatsuhana",
+              "description": "All 47 rooms with private open-air hot spring bath. Rooftop infinity pool. Sleek modern luxury meets Japanese tradition.",
+              "cost": "From ~86,300 yen/night (~$575 USD)",
+              "shuttle": "Free from Hakone-Yumoto Station (10 min)"
+            },
+            "alternatives": [
+              {"name": "Yoshimatsu", "note": "Famous for Mt. Fuji views from private bath. Book the Fuji-view room early."},
+              {"name": "Gora Hanaougi", "note": "Luxury with mountain views from every room's private bath."},
+              {"name": "Hakone Suishoen", "note": "Best value — all 23 rooms with private baths, fresh spring water."},
+              {"name": "Kinnotake Tonosawa", "note": "Modern luxury with terrace private baths."}
+            ]
+          },
+          "suggestedItinerary": [
+            "Day 1 (Mar 16): Romancecar from Shinjuku (~85 min) → Check into ryokan → Bus to Moto-Hakone → Hakone Shrine (floating torii, matchmaking blessing) → Lake Ashi pirate ship cruise → Private onsen + kaiseki dinner",
+            "Day 2 (Mar 17): Hakone Loop day — Tozan Railway → Open Air Museum (Picasso + foot bath) → Cable car → Owakudani (black eggs) → Ropeway → Lake Ashi → Optional: Pola Museum → Private onsen + kaiseki dinner",
+            "Day 3 (Mar 18): Morning ryokan relaxation + final onsen → Yosegi-zaiku souvenir shopping in Hakone-Yumoto → Train to Odawara → Shinkansen to Kyoto (~2 hrs) → Arrive mid-afternoon"
+          ]
+        },
+        {
+          "name": "Kyoto",
+          "dates": "Mar 19-21",
+          "lat": 35.0116,
+          "lng": 135.7681,
+          "description": "Japan's cultural heart — 3 nights exploring ancient temples, bamboo groves, geisha districts, and riverside dining alleys, all by bicycle. Includes a day trip to Nara to meet 1,200 sacred deer.",
+          "transitInfo": {
+            "arrival": "Shinkansen from Odawara (~2 hours)",
+            "departure": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)"
+          },
+          "activities": [
+            {
+              "name": "Fushimi Inari Shrine",
+              "category": "sightseeing",
+              "description": "Thousands of vermillion torii gates winding up a mountainside. Most visited sight in Kyoto.",
+              "hours": "Open 24 hours",
+              "cost": "Free",
+              "timeNeeded": "1.5-3 hours",
+              "reservationRequired": false,
+              "tip": "Go early morning (before 8 AM) or evening."
+            },
+            {
+              "name": "Kinkaku-ji (Golden Pavilion)",
+              "category": "sightseeing",
+              "description": "Gold-leaf pavilion reflected in a mirror pond.",
+              "hours": "9:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Arashiyama Bamboo Grove & Monkey Park",
+              "category": "sightseeing",
+              "description": "Ethereal bamboo tunnel with nearby monkey park offering panoramic views.",
+              "hours": "Bamboo: always; Monkey Park: 9 AM - 4:30 PM",
+              "cost": "Bamboo free; Monkey Park 550 yen",
+              "timeNeeded": "2-4 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Kiyomizu-dera",
+              "category": "sightseeing",
+              "description": "Dramatic hillside temple with wooden terrace over a valley.",
+              "hours": "6:00 AM - 6:00 PM",
+              "cost": "400 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Ginkaku-ji & Philosopher's Path",
+              "category": "sightseeing",
+              "description": "Zen temple with sand garden leading to a 2km cherry tree walk.",
+              "hours": "8:30 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "1-2 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Nijo Castle",
+              "category": "sightseeing",
+              "description": "UNESCO Edo-period castle with nightingale floors and painted screens.",
+              "hours": "8:45 AM - 5:00 PM",
+              "cost": "1,300 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            },
+            {
+              "name": "Gion District Walk",
+              "category": "sightseeing",
+              "description": "Geisha district with traditional machiya houses. Best at dusk.",
+              "hours": "Always; best at dusk",
+              "cost": "Free",
+              "timeNeeded": "1-2 hours"
+            },
+            {
+              "name": "Nara Day Trip",
+              "category": "day-trip",
+              "description": "1,200 sacred deer, Great Buddha at Todai-ji, and Kasuga Taisha's stone lanterns.",
+              "hours": "Full day (5-7 hours)",
+              "cost": "Train ~760 yen each way; temples 600 yen each",
+              "timeNeeded": "5-7 hours",
+              "route": "Kasuga Taisha → Nigatsu-do → Todai-ji → Deer Park → Kofuku-ji → Higashimuki shopping",
+              "transit": "Kintetsu from Kyoto (~35 min, 760 yen)"
+            },
+            {
+              "name": "Ryoan-ji",
+              "category": "sightseeing",
+              "description": "Japan's most famous Zen rock garden — 15 stones, only 14 visible from any angle.",
+              "hours": "8:00 AM - 5:00 PM",
+              "cost": "500 yen",
+              "timeNeeded": "45 min - 1 hour",
+              "reservationRequired": false
+            },
+            {
+              "name": "Nanzen-ji",
+              "category": "sightseeing",
+              "description": "Zen temple with massive gate and Roman-style brick aqueduct.",
+              "hours": "8:40 AM - 5:00 PM",
+              "cost": "600 yen",
+              "timeNeeded": "1-1.5 hours",
+              "reservationRequired": false
+            }
+          ],
+          "food": [
+            {
+              "name": "Nishiki Market",
+              "neighborhood": "Downtown Kyoto",
+              "description": "'Kyoto's Kitchen' — 100+ vendors with seafood, pickles, matcha, street food.",
+              "cuisine": "Market / street food",
+              "cost": "100-500 yen per item"
+            },
+            {
+              "name": "Kikunoi Honten",
+              "neighborhood": "Higashiyama",
+              "description": "Three-Michelin-star kaiseki. Pinnacle of Kyoto cuisine.",
+              "cuisine": "Kaiseki",
+              "cost": "15,000-35,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Guilo Guilo Hitoshina",
+              "neighborhood": "Shijo area",
+              "description": "Affordable modern kaiseki. Open kitchen counter seating.",
+              "cuisine": "Modern kaiseki",
+              "cost": "4,000-6,000 yen/person",
+              "reservationRequired": true
+            },
+            {
+              "name": "Pontocho Dining Alley",
+              "neighborhood": "Pontocho",
+              "description": "Atmospheric alley along the Kamo River with riverside terraces.",
+              "cuisine": "Various"
+            },
+            {
+              "name": "Nanzen-ji Junsei (Yudofu)",
+              "neighborhood": "Near Nanzen-ji",
+              "description": "Traditional tofu in a garden setting.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person"
+            },
+            {
+              "name": "Shoraian (Arashiyama)",
+              "neighborhood": "Arashiyama",
+              "description": "Tofu kaiseki with river views.",
+              "cuisine": "Tofu kaiseki",
+              "cost": "3,000-5,000 yen/person"
+            }
+          ],
+          "nightlife": [
+            {
+              "name": "Bee's Knees",
+              "neighborhood": "Downtown Kyoto",
+              "description": "World's 50 Best Bars speakeasy.",
+              "cost": "1,500-2,500 yen/cocktail",
+              "reservationRequired": true
+            },
+            {
+              "name": "L'Escamoteur",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Magic-themed bar.",
+              "cost": "1,500-2,000 yen/cocktail"
+            },
+            {
+              "name": "Sake Bar Asakura",
+              "neighborhood": "Downtown Kyoto",
+              "description": "English-speaking owner, sake education and pairings.",
+              "cost": "2,000-4,000 yen/person"
+            },
+            {
+              "name": "Bar Rocking Chair",
+              "neighborhood": "Downtown Kyoto",
+              "description": "Seasonal Japanese-ingredient cocktails.",
+              "cost": "1,500-2,500 yen/cocktail"
+            }
+          ],
+          "biking": {
+            "recommendation": "KCTP — 1,000 yen/day, by Kyoto Station, English staff.",
+            "alternatives": ["J-Cycle: 800 yen/day", "Kyoto Eco Trip: e-bikes 2,400 yen/day"],
+            "rules": ["Ride left", "Designated parking (3,500 yen impound)", "Walk steep areas"],
+            "bestRoutes": ["Philosopher's Path", "Kamo River path", "Arashiyama riverside", "Northern temples"]
+          },
+          "tips": [
+            "Stay between Kyoto Station and Shijo-dori.",
+            "Cherry blossoms: first bloom March 24-25. May see early varieties.",
+            "Nara: Kintetsu train (35 min, 760 yen).",
+            "Gion photography ban on side streets (10,000 yen fine)."
+          ],
+          "suggestedItinerary": [
+            "Day 1 (Mar 19): Arrive from Hakone → Rent bikes → Fushimi Inari (afternoon) → Gion dusk → Pontocho dinner → sake bar",
+            "Day 2 (Mar 20): Nara day trip (Kasuga Taisha → Todai-ji → Deer Park → return 4 PM) → evening Kyoto",
+            "Day 3 (Mar 21): Arashiyama morning (bamboo, monkey park, Shoraian) → Kinkaku-ji & Ryoan-ji → Kiyomizu-dera sunset → farewell dinner"
+          ]
+        },
+        {
+          "name": "Tokyo (Return)",
+          "dates": "Mar 22-23",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "description": "One final night in Tokyo — catch the first cherry blossoms (first bloom: March 21), revisit favorites, and soak it all in one last time.",
+          "transitInfo": {
+            "arrival": "Shinkansen Kyoto → Tokyo (~2 hrs 15 min via Hikari)",
+            "departure": "To Narita Airport for flight home March 24"
+          },
+          "activities": [
+            {
+              "name": "Early Cherry Blossoms",
+              "category": "nature",
+              "description": "First bloom March 21. Visit Yoyogi Park, Shinjuku Gyoen, or Ueno Park for the first blossoms.",
+              "cost": "Shinjuku Gyoen 500 yen; others free"
+            },
+            {
+              "name": "Revisit Favorites or Fill Gaps",
+              "category": "sightseeing",
+              "description": "Last chance for anything missed. Great day for souvenir shopping."
+            }
+          ],
+          "food": [
+            {
+              "name": "Farewell Dinner",
+              "description": "Return to a favorite or try one last new spot."
+            }
+          ],
+          "nightlife": [],
+          "tips": [
+            "Pack the night before. Allow 3 hours before flight for Narita Express + airport."
+          ]
+        }
+      ]
+    }
+  ]
+}

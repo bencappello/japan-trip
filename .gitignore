@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment / secrets
+.env
+.env.*
+*.secret
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node (if ever added)
+node_modules/
+npm-debug.log*
+
+# Python (if ever used for local server)
+__pycache__/
+*.pyc
+
+# Claude agent memory (internal tooling, not project source)
+.claude/
